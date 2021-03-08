@@ -39,6 +39,38 @@ These sets of controls are exposed through enumerations defined by QVRInput as f
 * Button touched: `QVRInput.ButtonAction.Touch`
 * Button not touched: `QVRInput.ButtonAction.UnTouch`
 
+# Connection, Battery
+Get the connection status and remaining battery of Controllers.
+
+Sample:
+```C#
+/// <summary>Get the connection status</summary>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Connection Status</returns>
+public static bool IsControllerConnected(Controller controllerMask = Controller.Default)
+{
+    DEVICE_ID deviceId = QVRInputUtil.Ctrl2DeviceId(controllerMask);
+    return InputControllerData.GetIsConnected(deviceId);
+}
+
+/// <summary>Get the remaining battery</summary>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Battery Percentage</returns>
+public static int GetLocalControllerBatteryPercent(Controller controllerMask = Controller.Default)
+{
+    DEVICE_ID deviceId = QVRInputUtil.Ctrl2DeviceId(controllerMask);
+    return InputControllerData.GetRawBatteryLevel(deviceId);
+}
+```
+
+
+
+# Position, Rotation, Speed, Velocity, Acceleration
+
+# Button, Touch, Press Time
+
+
+
 # Haptics
 Start and stop haptics for a controller. 
 
@@ -53,3 +85,5 @@ public static void StartVibration(float amplitude, float duration, Controller co
    QVRPlugin.QVRSDKCorePlugins.QVR_ControllerStartVibration((int)deviceId, amplitude, duration);
 }
 ```
+
+# 
