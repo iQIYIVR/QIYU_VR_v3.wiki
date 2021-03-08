@@ -14,9 +14,10 @@
 Comming Soon.
 
 # Native
-* Account Linking
-* Deep Linking
-* DLC
+* Platform Solutions
+  * IQIYI Account Linking
+  * App Deep Linking
+  * Downloadable Content (DLC)
 
 # Developer Tools
 * Performance Testing
