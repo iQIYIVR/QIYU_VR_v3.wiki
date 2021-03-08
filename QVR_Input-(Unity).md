@@ -65,7 +65,58 @@ public static int GetLocalControllerBatteryPercent(Controller controllerMask = C
 
 
 
-# Position, Rotation, Speed, Velocity, Acceleration
+# Position, Rotation, Acceleration
+Get the Position, Rotation, Linear Speed, Angular Velocity, Angular Acceleration of Controller.
+
+Sample:
+```C#
+/// <summary>Get the position of Controllers</summary>
+/// <param name="controllerMask">Controller</param>
+/// <returns> Vector3 Controller World Coordinates </returns>
+public static Vector3 GetLocalControllerPosition(Controller controllerMask = Controller.Default)
+{
+    DEVICE_ID deviceId = QVRInputUtil.Ctrl2DeviceId(controllerMask);
+    return InputControllerData.GetRawPosition(deviceId);
+}
+
+/// <summary>Get the rotation of Controllers</summary>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Controller Quaternion</returns>
+public static Quaternion GetLocalControllerRotation(Controller controllerMask = Controller.Default)
+{
+    DEVICE_ID deviceId = QVRInputUtil.Ctrl2DeviceId(controllerMask);
+    return InputControllerData.GetRawRotation(deviceId);
+}
+
+/// <summary>Get the Linear Speed of Controllers</summary>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Vector3 Controller Linear Speed</returns>
+public static Vector3 GetLocalControllerVelocity(Controller controllerMask = Controller.Default)
+{
+    DEVICE_ID deviceId = QVRInputUtil.Ctrl2DeviceId(controllerMask);
+    return InputControllerData.GetRawVelocity(deviceId);
+}
+
+/// <summary>Get the Angular Velocity of Controllers</summary>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Vector3 Controller Angular Velocity</returns>
+public static Vector3 GetLocalControllerAngularVelocity(Controller controllerMask = Controller.Default)
+{
+    DEVICE_ID deviceId = QVRInputUtil.Ctrl2DeviceId(controllerMask);
+    return InputControllerData.GetRawAngVelocity(deviceId);
+}
+
+/// <summary>Get the Angular Acceleration of Controllers</summary>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Vector3 Controller Angular Acceleration</returns>
+public static Vector3 GetLocalControllerAngularAcceleration(Controller controllerMask = Controller.Default)
+{
+    DEVICE_ID deviceId = QVRInputUtil.Ctrl2DeviceId(controllerMask);
+    return InputControllerData.GetRawAngAcc(deviceId);
+}
+```
+
+
 
 # Button, Touch, Press Time
 
