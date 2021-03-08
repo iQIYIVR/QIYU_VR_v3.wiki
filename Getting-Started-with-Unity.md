@@ -8,8 +8,10 @@ Learn how to import QIYU Unity VR SDK Package and do basic testing for your envi
 QIYU 3
 
 # Software Requirements
-
-
+Development Software:
+* Unity Editor (Recommend version 2018.4.6, 2019.4.12, 2019.4.16, 2019.4.18, 2019.4.20)
+* Android SDK API level 26 and above.
+* JDK 1.8.0 and above.
 
 # Quick Start 
 * Step 1: Open Unity Editor, and create a New 3D Project
