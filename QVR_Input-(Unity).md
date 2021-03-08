@@ -39,27 +39,23 @@ These sets of controls are exposed through enumerations defined by QVRInput as f
 * Button touched: `QVRInput.ButtonAction.Touch`
 * Button not touched: `QVRInput.ButtonAction.UnTouch`
 
-# Connection, Battery
-Get the connection status and remaining battery of Controllers.
+# Button, Touch, Strength
+
+In addition to traditional gamepad buttons, the QIYU-3 controllers feature capacitive-sensitive control surfaces which detect when the user’s fingers or thumbs make physical contact (Touch), and the strength of the keys (Strength). 
+
+## Get the controller button event
+
+If you hold to push the button, the event will always be triggered.
 
 Sample:
 ```C#
-/// <summary>Get the connection status</summary>
+/// <summary>Get the controller button event</summary>
+/// <param name="buttonMask">Virtual Key</param>
 /// <param name="controllerMask">Controller</param>
-/// <returns>Connection Status</returns>
-public static bool IsControllerConnected(Controller controllerMask = Controller.Default)
+/// <returns>Original button state</returns>
+public static bool GetRawDown(VirtualButton virtualButton, Controller controllerMask = Controller.Default)
 {
-    DEVICE_ID deviceId = QVRInputUtil.Ctrl2DeviceId(controllerMask);
-    return InputControllerData.GetIsConnected(deviceId);
-}
-
-/// <summary>Get the remaining battery</summary>
-/// <param name="controllerMask">Controller</param>
-/// <returns>Battery Percentage</returns>
-public static int GetLocalControllerBatteryPercent(Controller controllerMask = Controller.Default)
-{
-    DEVICE_ID deviceId = QVRInputUtil.Ctrl2DeviceId(controllerMask);
-    return InputControllerData.GetRawBatteryLevel(deviceId);
+return InputAlgoManager.Instance.GetVirtualButtonRawData<bool>;(QVRInputUtil.GetControllerFromDefault(controllerMask), virtualButton, ButtonAction.Down);
 }
 ```
 
@@ -117,11 +113,6 @@ public static Vector3 GetLocalControllerAngularAcceleration(Controller controlle
 ```
 
 
-
-# Button, Touch, Press Time
-
-
-
 # Haptics
 Start and stop haptics for a controller. 
 
@@ -137,4 +128,27 @@ public static void StartVibration(float amplitude, float duration, Controller co
 }
 ```
 
-# 
+# Connection, Battery
+
+Get the connection status and remaining battery of Controllers.
+
+Sample:
+```C#
+/// <summary>Get the connection status</summary>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Connection Status</returns>
+public static bool IsControllerConnected(Controller controllerMask = Controller.Default)
+{
+    DEVICE_ID deviceId = QVRInputUtil.Ctrl2DeviceId(controllerMask);
+    return InputControllerData.GetIsConnected(deviceId);
+}
+
+/// <summary>Get the remaining battery</summary>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Battery Percentage</returns>
+public static int GetLocalControllerBatteryPercent(Controller controllerMask = Controller.Default)
+{
+    DEVICE_ID deviceId = QVRInputUtil.Ctrl2DeviceId(controllerMask);
+    return InputControllerData.GetRawBatteryLevel(deviceId);
+}
+```
