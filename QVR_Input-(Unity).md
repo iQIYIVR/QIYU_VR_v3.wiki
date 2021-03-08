@@ -43,9 +43,7 @@ These sets of controls are exposed through enumerations defined by QVRInput as f
 
 In addition to traditional gamepad buttons, the QIYU-3 controllers feature capacitive-sensitive control surfaces which detect when the user’s fingers or thumbs make physical contact (Touch), and the strength of the keys (Strength). 
 
-## Get the controller button event
-
-If you hold to push the button, the event will always be triggered.
+> If you hold to push the button, the event will always be triggered.
 
 Sample:
 ```C#
@@ -57,8 +55,51 @@ public static bool GetRawDown(VirtualButton virtualButton, Controller controller
 {
 return InputAlgoManager.Instance.GetVirtualButtonRawData<bool>;(QVRInputUtil.GetControllerFromDefault(controllerMask), virtualButton, ButtonAction.Down);
 }
-```
 
+/// <summary>Get the Controller Button Trigger Event</summary>
+/// <param name="buttonMask">Virtual Key</param>
+/// <param name="buttonAction">Button trigger action</param>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Status value (valid in the current frame)</returns>
+public static bool Get(VirtualButton virtualButton, ButtonAction buttonAction, Controller controllerMask = Controller.Default)
+{
+    return InputAlgoManager.Instance.GetTriggerEvent(QVRInputUtil.GetControllerFromDefault(controllerMask), virtualButton, buttonAction);
+}
+
+/// <summary>Get controller button touch State</summary>
+/// <param name="virtualButton">;Virtual Key</param>;
+/// <param name="controllerMask">Controller</param>;
+/// <returns>Button touch staus</returns>;
+public static bool GetRawTouch(VirtualButton virtualButton, Controller controllerMask = Controller.Default)
+{
+return InputAlgoManager.Instance.GetVirtualButtonRawData<bool>;(QVRInputUtil.GetControllerFromDefault(controllerMask), virtualButton, ButtonAction.Touch);
+}
+
+/// <summary>Get controller press time</summary>
+/// <param name="buttonMask">Virtual Key</param>;
+/// <param name="controllerMask">Controller</param>;
+/// <returns>Buttton Press Time</returns>;
+public static float GetPressTime(VirtualButton virtualButton, Controller controllerMask = Controller.Default)
+{
+    return InputAlgoManager.Instance.GetDurationTime(QVRInputUtil.GetControllerFromDefault(controllerMask), virtualButton, ButtonAction.Down);
+}
+
+/// <summary>Get the Controller Trigger button Strength</summary>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Trigger key strength[0,10]</returns>
+public static int GetTriggerForce(Controller controllerMask = Controller.Default)
+{
+return InputAlgoManager.Instance.GetVirtualButtonRawData<int>;(QVRInputUtil.GetControllerFromDefault(controllerMask), VirtualButton.Trigger, ButtonAction.Force);
+}
+
+/// <summary>Get the Controller Grip button Strength</summary>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Grip key strength[0,10]</returns>
+public static int GetGripForce(Controller controllerMask = Controller.Default)
+{
+return InputAlgoManager.Instance.GetVirtualButtonRawData<int>;(QVRInputUtil.GetControllerFromDefault(controllerMask), VirtualButton.Grip, ButtonAction.Force);
+}
+```
 
 
 # Position, Rotation, Acceleration
