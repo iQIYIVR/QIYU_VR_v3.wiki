@@ -16,14 +16,28 @@ These sets of controls are exposed through enumerations defined by QVRInput as f
 
 ## Physical Key Enumeration
 
-* Trigger Button: `QVRInput.Virtual Button.Trigger`
+* Trigger Button: `QVRInput.VirtualButton.Trigger`
 * Grap Button: `QVRInput.VirtualButton.Grip`
 * Home Button: `QVRInput.VirtualButton.Home`
 * A Button in Right Hand: `QVRInput.VirtualButton.A`
 * B Button in Right Hand: `QVRInput.VirtualButton.B`
 * ThumbStick: `QVRInput.VirtualButton.JoyStick`
 * X Button in Left Hand: `QVRInput.VirtualButton.X`
-* Y Button in Left Hand: `QVRInput.Virtual Button.Y`
+* Y Button in Left Hand: `QVRInput.VirtualButton.Y`
+
+## Button State
+* Button up: `QVRInput.ButtonAction.Up`
+* Button down: `QVRInput.ButtonAction.Down`
+* Long press: `QVRInput.ButtonAction.LongDown`
+* Short press: `QVRInput.ButtonAction.ShortDown`
+* Keystroke (Trigger and Grip): `QVRInput.ButtonAction.Force`
+* Thumb-stick position: `QVRInput.ButtonAction.Pos`
+* Move the Thumb-stick left: `QVRInput.ButtonAction.SwipeLeft`
+* Move the Thumb-stick right: `QVRInput.ButtonAction.SwipeRight`
+* Move the Thumb-stick forward: `QVRInput.ButtonAction.SwipeUp`
+* Move the Thumb-stick backward: `QVRInput.ButtonAction.SwipeDown`
+* Button touched: `QVRInput.ButtonAction.Touch`
+* Button not touched: `QVRInput.ButtonAction.UnTouch`
 
 
 
