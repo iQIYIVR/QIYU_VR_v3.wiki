@@ -47,6 +47,24 @@ In addition to traditional gamepad buttons, the QIYU-3 controllers feature capac
 
 Sample:
 ```C#
+/// <summary> Get the Controller Button Event Down Event</summary>
+/// <param name="buttonMask">Virtual Key</param>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Status value (valid in the current frame)</returns>
+public static bool GetDown(VirtualButton virtualButton, Controller controllerMask = Controller.Default)
+{
+    return InputAlgoManager.Instance.GetTriggerEvent(QVRInputUtil.GetControllerFromDefault(controllerMask), virtualButton, ButtonAction.Down);
+}
+
+/// <summary>Get the Controller Button Up Event</summary>
+/// <param name="buttonMask">Virtual Key</param>
+/// <param name="controllerMask">Controller</param>
+/// <returns>Status value (valid in the current frame)</returns>
+public static bool GetUp(VirtualButton virtualButton, Controller controllerMask = Controller.Default)
+{
+    return InputAlgoManager.Instance.GetTriggerEvent(QVRInputUtil.GetControllerFromDefault(controllerMask), virtualButton, ButtonAction.Up);
+}
+
 /// <summary>Get the controller button event</summary>
 /// <param name="buttonMask">Virtual Key</param>
 /// <param name="controllerMask">Controller</param>
@@ -99,6 +117,24 @@ public static int GetGripForce(Controller controllerMask = Controller.Default)
 {
 return InputAlgoManager.Instance.GetVirtualButtonRawData<int>;(QVRInputUtil.GetControllerFromDefault(controllerMask), VirtualButton.Grip, ButtonAction.Force);
 }
+
+/// <summary>Get the position of the Controller ThumbStick</summary>
+/// <param name="controllerMask">Controller</param>
+/// <returns> Vector2 x[-1, 1], y[-1,1]</returns>
+public static Vector2 GetJoyStickPosition(Controller controllerMask = Controller.Default)
+{
+    return InputAlgoManager.Instance.GetVirtualButtonRawData<Vector2>;(QVRInputUtil.GetControllerFromDefault(controllerMask), VirtualButton.JoyStick, ButtonAction.Pos);
+}
+
+/// <summaryGet the Controller ThumbStick toggle events</summary>
+/// <param name="buttonAction">Action</param>
+/// <param name="controllerMask">Controller</param>
+/// <returns>ThumbStick toggle event (valid for current frame)</returns>
+public static bool GetJoyStickSwipeEvent(ButtonAction buttonAction, Controller controllerMask = Controller.Default)
+{
+    return InputAlgoManager.Instance.GetTriggerEvent(QVRInputUtil.GetControllerFromDefault(controllerMask), VirtualButton.JoyStick, buttonAction);
+}
+
 ```
 
 
