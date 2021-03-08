@@ -2,14 +2,13 @@
 [Overview](https://github.com/iQIYIVR/QIYU_VR_v3/wiki)
 
 # Unity
-Introduction
-Getting Started
-Input
-* Controller
+* Introduction
+* Getting Started
+* Input
 * Haptics
 * VR Keyboard
-Audio
-Advanced Rendering 
+* Audio
+* Advanced Rendering 
 
 # Unreal 
 Comming Soon.
