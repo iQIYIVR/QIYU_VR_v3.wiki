@@ -5,6 +5,7 @@ Supported Software
 * Unity Editor : Recommend Unity 2018.4.6, 2019.4.12, 2019.4.16, 2019.4.18, 2019.4.20.
 * Android SDK : Require API Level 26 (Android 8.0) and above.
 * JDK: Require 1.8.0 and above.
+
 Supported Devices
 * QIYU 3
 
