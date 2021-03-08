@@ -4,6 +4,13 @@ Learn how to import QIYU Unity VR SDK Package and do basic testing for your envi
 > We assume that you have an understanding of what virtual reality is and the terms it uses. If not, check the [Unity Glossary](https://unity3d.com/what-is-xr-glossary).
 > Before using the QIYU VR SDK, we highly recommend that you to read [Unity XR Document](https://docs.unity3d.com/Manual/XR.html), then correctly install the Unity Editor and ADB debugging tools.
 
+# Supported Devices
+QIYU 3
+
+# Software Requirements
+
+
+
 # Quick Start 
 * Step 1: Open Unity Editor, and create a New 3D Project
 * Step 2: Modify the platform to the Android platform
