@@ -4,7 +4,7 @@
 # Unity
 * [Introduction](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Introduction-to-Unity-SDK)
 * [Getting Started](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Getting-Started-with-Unity)
-* Input
+* [Input](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Input-(Unity))
 * Haptics
 * VR Keyboard
 * Audio
