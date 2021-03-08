@@ -1,6 +1,9 @@
-Welcome to QIYU-3 Developer Documentation.
+Welcome to QIYU-3 Developer SDK.
 
-# Content
+# Supported Devices
+* QIYU 3
+
+# Documentation
 1. Unity
 2. Unreal Engine
 3. Native
