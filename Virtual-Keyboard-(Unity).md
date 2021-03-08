@@ -2,6 +2,10 @@ The Virtual Input Keyboard is integrated into the QIYU-3 SDK, which is convenien
 
 # Enable system keyboard from Unity
 
-**Step1**: Drag the VRInputField prefab into the UI.
+**Step1**: Import QIYU Unity SDK Package.
 
-**Step2**: Click the control to pop up the keyboard.
+**Step2**: Drag the VRInputField prefab into the UI.
+
+> Asset/QVRSDK/Keyboard/Prefab/VrInputField
+
+**Step3**: Click the control to pop up the keyboard.
