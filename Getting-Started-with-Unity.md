@@ -13,14 +13,20 @@ Development Software:
 * Android SDK API level 26 and above.
 * JDK 1.8.0 and above.
 
-# Build New Project 
+# Create New Project 
 Step 1: Open Unity Hub, and create a New 3D Project.
+
 Step 2: Modify the platform to the Android platform.
+
 Step 3: Import QIYU Unity SDK Package.
+
 Step 4: Drag the QVRMain prefab into the scene.
+
 Step 5: Delete the Main Camera, and create an object.
+
 Step 6: Simulation Run.
 * Click the Run button, and use the single camera mode in the editor.
+
 Step 7: Built Package
 * Modify the configuration as follows:
 
