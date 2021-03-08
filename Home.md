@@ -6,7 +6,7 @@ QIYU-3 is an all-in-one 6-DOF VR headset produced by IQIYI, this document introd
 
 
 The SDK architecture is shown in the following figure:
-![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/home.about.architecture.sdk.png)
+
 
 # Supported Devices
 * QIYU 3
