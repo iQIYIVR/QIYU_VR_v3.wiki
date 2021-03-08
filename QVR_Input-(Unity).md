@@ -39,8 +39,17 @@ These sets of controls are exposed through enumerations defined by QVRInput as f
 * Button touched: `QVRInput.ButtonAction.Touch`
 * Button not touched: `QVRInput.ButtonAction.UnTouch`
 
+# Haptics
+Start and stop haptics for a controller. 
 
+* Vibration amplitude, Range from 1 to 15. 
+* Vibration duration time, The unit is milliseconds, Range from 1 to 4095.
 
-
-
-
+Sample:
+```C#
+public static void StartVibration(float amplitude, float duration, Controller controllerMask = Controller.Default)
+{
+   DEVICE_ID deviceId = QVRInputUtil.Ctrl2DeviceId(controllerMask); 
+   QVRPlugin.QVRSDKCorePlugins.QVR_ControllerStartVibration((int)deviceId, amplitude, duration);
+}
+```
