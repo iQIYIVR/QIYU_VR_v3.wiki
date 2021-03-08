@@ -10,9 +10,9 @@ These sets of controls are exposed through enumerations defined by QVRInput as f
 
 ## Device Enumeration
 
-* Left Hand: `QVRInput. Controller. LTouch`
-* Right Hand: `QVRInput. Controller. RTouch`
-* The main hand with rays is used by default: `QVRInput. Controller. Default`
+* Left Hand: `QVRInput.Controller.LTouch`
+* Right Hand: `QVRInput.Controller.RTouch`
+* The main hand with rays is used by default: `QVRInput.Controller.Default`
 
 ## Physical Key Enumeration
 
