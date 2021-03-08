@@ -9,9 +9,9 @@ QIYU 3
 
 # Software Requirements
 Development Software:
-* Unity Editor (Recommend version 2018.4.6, 2019.4.12, 2019.4.16, 2019.4.18, 2019.4.20)
-* Android SDK API level 26 and above.
-* JDK 1.8.0 and above.
+* **Unity Editor** (Recommend version 2018.4.6, 2019.4.12, 2019.4.16, 2019.4.18, 2019.4.20)
+* **Android SDK** API level 26 and above.
+* **JDK** 1.8.0 and above.
 
 # Create New Project 
 **Step 1**: Open Unity Hub, and create a New 3D Project.
