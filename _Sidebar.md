@@ -1,6 +1,5 @@
 # Home
 * [Overview](https://github.com/iQIYIVR/QIYU_VR_v3/wiki)
-* Downloads
 
 # Unity
 * [Introduction](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Introduction-to-Unity-SDK)
@@ -9,7 +8,8 @@
 * Haptics
 * VR Keyboard
 * Audio
-* Advanced Rendering 
+* Advanced Rendering
+* Downloads
 
 # Unreal 
 Comming Soon.
