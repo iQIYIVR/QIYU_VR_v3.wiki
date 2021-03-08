@@ -14,7 +14,7 @@ Supported Device
 # Download
 [Unity SDK Package Download URL](https://github.com/iQIYIVR/QIYU_VR_v3/blob/34e8a13990c29cc5a7850d01ed1854c1f2bab881/XR64Bit20210303.unitypackage)
 
-# Unity Package directory description
+# Unity Package Directory Description
 The SDK is provided in the UnityPackage, and the developer can see the following directories after importing:
 - QYVRSample directory: Provide SDK Demo project
 - QYVRSDK directory: each subdirectory in this directory corresponds to a function in the SDK
