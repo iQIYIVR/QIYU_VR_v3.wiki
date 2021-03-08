@@ -14,20 +14,32 @@ Development Software:
 * JDK 1.8.0 and above.
 
 # Create New Project 
-Step 1: Open Unity Hub, and create a New 3D Project.
+**Step 1**: Open Unity Hub, and create a New 3D Project.
 
-Step 2: Modify the platform to the Android platform.
+**Step 2**: Modify the platform to the Android platform.
 
-Step 3: Import QIYU Unity SDK Package.
+**Step 3**: Import QIYU Unity SDK Package.
 
-Step 4: Drag the QVRMain prefab into the scene.
+Unity Package Directory Description
+The SDK is provided in the UnityPackage, and the developer can see the following directories after importing:
 
-Step 5: Delete the Main Camera, and create an object.
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/introduction.unity.package.directory.png)
 
-Step 6: Simulation Run.
+- QYVRSample directory: Provide SDK Demo project
+- QYVRSDK directory: each subdirectory in this directory corresponds to a function in the SDK
+  - Controller directory:  controller related functions
+  - KeyBoard directory: VR keyboard related functions
+  - QVRMain directory: contains platform, system interaction and other functions and resources
+  - SVR directory: sensor and rendering related functions
+
+**Step 4**: Drag the QVRMain prefab into the scene.
+
+**Step 5**: Delete the Main Camera, and create an object.
+
+**Step 6**: Simulation Run.
 * Click the Run button, and use the single camera mode in the editor.
 
-Step 7: Built Package
+**Step 7**: Built Package
 * Modify the configuration as follows:
 
 
