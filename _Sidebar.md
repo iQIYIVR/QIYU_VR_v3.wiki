@@ -14,10 +14,9 @@
 Comming Soon.
 
 # Native
-Comming Soon.
-
-# Platform Solution
 * Account Linking
 * Deep Linking
 * DLC
+
+# Developer Tools
 * Performance Testing Tools
