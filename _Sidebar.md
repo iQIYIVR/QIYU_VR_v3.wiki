@@ -4,7 +4,7 @@
 # Unity
 * [Getting Started](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Getting-Started-with-Unity)
 * [Controller](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/QVR_Input-(Unity))
-* Virtual Keyboard
+* [https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Virtual-Keyboard-(Unity)](Virtual Keyboard)
 * Audio
 * Advanced Rendering
 * Downloads
