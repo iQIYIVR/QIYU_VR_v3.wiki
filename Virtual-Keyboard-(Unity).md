@@ -6,6 +6,6 @@ The Virtual Input Keyboard is integrated into the QIYU-3 SDK, which is convenien
 
 **Step2**: Drag the VRInputField prefab into the UI.
 
-> Asset/QVRSDK/Keyboard/Prefab/VrInputField
+> Directory: Asset/QVRSDK/Keyboard/Prefab/VrInputField
 
 **Step3**: Click the control to pop up the keyboard.
