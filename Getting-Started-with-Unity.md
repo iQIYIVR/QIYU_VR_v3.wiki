@@ -18,6 +18,8 @@ Development Software:
 
 **Step 2**: Modify the platform to the Android platform.
 
+> **Note**: Player Settings > XR Settings > Virtual Reality Supported Option not selected.
+
 **Step 3**: Import QIYU Unity SDK Package.
 
 The SDK is provided in the UnityPackage, and the developer can see the following directories after importing:
@@ -35,15 +37,12 @@ The SDK is provided in the UnityPackage, and the developer can see the following
 
 **Step 5**: Delete the Main Camera, and create an object.
 
+> **Note**: In the UI system, set the value of the Canvas EventCamer property to the EventCamera object of QVRMain.
+
 **Step 6**: Simulation Run.
 * Click the Run button in the Unity editor.
 
 **Step 7**: Built Package
 * Modify the configuration as follows:
 
-
-# Important Notes
-
-In the UI system, set the value of the Canvas EventCamer property to the EventCamera object of QVRMain
-
-PlayerSetings  XRSettings
+> **Note**: Scripting Backend > `IL2CPP`
