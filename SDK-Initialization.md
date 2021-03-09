@@ -1,5 +1,7 @@
 Prior to submitting your application to the QIYU Developer Platform, the QIYU SDK must be initialized according to the following：
 
+# Unity
+
 ```C#
 /// <summary>Initialize SDK</summary>;
 /// <param name="app_id">APPID</param>;
