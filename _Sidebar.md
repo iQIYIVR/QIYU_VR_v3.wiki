@@ -14,7 +14,7 @@ Comming Soon.
 
 # Native
 
-* SDK Initialization
+* [SDK Initialization](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/SDK-Initialization)
 * IQIYI Account Linking
 * App Deep Linking
 * Downloadable Content (DLC)
