@@ -1,4 +1,4 @@
-This guide describes guidelines and resources for creating a compelling VR audio experience in Unity.
+This document describes guidelines and resources for creating a compelling VR audio experience in Unity.
 
 # Enable Unity AudioSource Component
 
