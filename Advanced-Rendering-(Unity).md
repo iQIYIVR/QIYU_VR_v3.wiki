@@ -13,7 +13,7 @@ The higher the Foveation Level, the higher the efficiency, but the further away 
 
 * **Low Level**: Foveation Gain=(2,2), Foveation Area=0, Foveation Minimum=0.125
 
-* **Medium Level**: Foveation Gain=(3,3), Foveation Area=1, Foveation Minimum=0.125
+* **Med Level**: Foveation Gain=(3,3), Foveation Area=1, Foveation Minimum=0.125
 
 * **High Level**: Foveation Gain=(4,4), Foveation Area=2, Foveation Minimum=0.125
 
