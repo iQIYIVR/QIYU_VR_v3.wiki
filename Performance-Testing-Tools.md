@@ -9,7 +9,7 @@ Turn on performance check and print performance indicators in real time during o
 
 > After opening, a file will be generated under the /sdcard/ path. File name: package name-performance.csv
 
-# Performance analysis index
+# Performance Analysis Index
 
 * `Time Stamp`: Time Stamp (mm)
 * `FPS`: Frame Rate
