@@ -8,13 +8,13 @@ QVR_ Input encapsulates all the device input API, currently includes the input A
 # Controller Input Enumerations
 These sets of controls are exposed through enumerations defined by QVRInput as follows:
 
-## Device Enumeration
+### Device Enumeration
 
 * Left Hand: `QVRInput.Controller.LTouch`
 * Right Hand: `QVRInput.Controller.RTouch`
 * The main hand with rays is used by default: `QVRInput.Controller.Default`
 
-## Physical Key Enumeration
+### Physical Key Enumeration
 
 * Trigger Button: `QVRInput.VirtualButton.Trigger`
 * Grap Button: `QVRInput.VirtualButton.Grip`
@@ -25,7 +25,7 @@ These sets of controls are exposed through enumerations defined by QVRInput as f
 * X Button in Left Hand: `QVRInput.VirtualButton.X`
 * Y Button in Left Hand: `QVRInput.VirtualButton.Y`
 
-## Button State
+### Button State
 * Button up: `QVRInput.ButtonAction.Up`
 * Button down: `QVRInput.ButtonAction.Down`
 * Long press: `QVRInput.ButtonAction.LongDown`
