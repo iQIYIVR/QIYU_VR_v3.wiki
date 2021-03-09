@@ -18,7 +18,9 @@ Development Software:
 
 **Step 2**: Modify the platform to the Android platform.
 
-> **Note**: Player Settings > XR Settings > Virtual Reality Supported Option not selected.
+> **Note**: Build > Player Settings > XR Settings > Virtual Reality Supported Option not selected.
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/getting.started.switch.platform.unity.png)
 
 **Step 3**: Import QIYU Unity SDK Package.
 
@@ -35,14 +37,18 @@ The SDK is provided in the UnityPackage, and the developer can see the following
 
 **Step 4**: Drag the QVRMain prefab into the scene.
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/getting.started.qvrmain.unity.png)
+
 **Step 5**: Delete the Main Camera, and create an object.
 
 > **Note**: In the UI system, set the value of the Canvas EventCamer property to the EventCamera object of QVRMain.
 
 **Step 6**: Simulation Run.
-* Click the Run button in the Unity editor.
+Click the Run button in the Unity editor.
 
 **Step 7**: Built Package
-* Modify the configuration as follows:
+Modify the configuration as follows:
 
 > **Note**: Scripting Backend > `IL2CPP`
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/getting.started.build.package.unity.png)
