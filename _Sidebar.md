@@ -13,6 +13,8 @@
 Comming Soon.
 
 # Native
+
+* SDK Initialization
 * IQIYI Account Linking
 * App Deep Linking
 * Downloadable Content (DLC)
