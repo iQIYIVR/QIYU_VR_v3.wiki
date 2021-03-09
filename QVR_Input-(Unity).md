@@ -229,3 +229,18 @@ public static int GetLocalControllerBatteryPercent(Controller controllerMask = C
     return InputControllerData.GetRawBatteryLevel(deviceId);
 }
 ```
+
+# QVR Event
+
+In the VR program, you can monitor events to process the corresponding logic.
+
+The enumeration of events is as follows:
+
+- Device input event: `QVREventType. DEVICE_INPUT_EVENT`
+- Device input event (with value): `QVREventType. DEVICE_INPUT_EVENT_VALUE`
+
+Sample:
+
+- Listening Events: `QVREvent.AddListener (string message, EventCallBack callback)`
+- Remove Listening Events: `QVREvent.RemoveListener (string message, EventCallBack callback)`
+
