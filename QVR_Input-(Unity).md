@@ -236,8 +236,8 @@ In the VR program, you can monitor events to process the corresponding logic.
 
 The enumeration of events is as follows:
 
-- Device input event: `QVREventType. DEVICE_INPUT_EVENT`
-- Device input event (with value): `QVREventType. DEVICE_INPUT_EVENT_VALUE`
+- Device input event: `QVREventType.DEVICE_INPUT_EVENT`
+- Device input event (with value): `QVREventType.DEVICE_INPUT_EVENT_VALUE`
 
 Sample:
 
