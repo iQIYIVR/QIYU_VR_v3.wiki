@@ -1,5 +1,3 @@
-# Unity
-
 The performance check tool requires sdcard write permission, which is set in settings.
 
 Turn on performance check and print performance indicators in real time during operation.
