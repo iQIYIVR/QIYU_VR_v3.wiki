@@ -14,9 +14,9 @@ public static void InitQiyuSDK(string app_id, string developer_id, string app_se
 
 **Parameters Description**
 
-`developer_id`、`app_secret`、`sign_key`：will be generated automatically after the QIYU team assigns your developer account, you can log in to the QIYU developer site, click on your "Developer Name" at the top right corner to view the above parameters.
+* `developer_id`、`app_secret`、`sign_key`：will be generated automatically after the QIYU team assigns your developer account, you can log in to the QIYU developer site, click on your "Developer Name" at the top right corner to view the above parameters.
 
-`app_id`: after logging in to the QIYU developer site and having uploaded your applications, the system will generate an `app_id` for every application. 
+* `app_id`: after logging in to the QIYU developer site and having uploaded your applications, the system will generate an `app_id` for every application. 
 
 Sample:
 
