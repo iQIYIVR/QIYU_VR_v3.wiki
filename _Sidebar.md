@@ -20,4 +20,4 @@ Comming Soon.
 * [Downloadable Content (DLC)](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Downloadable-Content-(DLC))
 
 # Developer Tools
-* Performance Testing
+* [Performance Testing](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Performance-Testing-Tools)
