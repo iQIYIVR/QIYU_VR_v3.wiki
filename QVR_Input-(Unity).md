@@ -3,7 +3,19 @@ QVR_ Input encapsulates all the device input API, currently includes the input A
 # Default Controller Input Mapping
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/img.qiyu3.controllers.frame.png)
 
+# QVR Event
 
+In the VR program, you can monitor events to process the corresponding logic.
+
+The enumeration of events is as follows:
+
+- **Device input event**: `QVREventType.DEVICE_INPUT_EVENT`
+- **Device input event (with value)**: `QVREventType.DEVICE_INPUT_EVENT_VALUE`
+
+Sample:
+
+- **Listening Events**: `QVREvent.AddListener (string message, EventCallBack callback)`
+- **Remove Listening Events**: `QVREvent.RemoveListener (string message, EventCallBack callback)`
 
 # Controller Input Enumerations
 These sets of controls are exposed through enumerations defined by QVRInput as follows:
@@ -230,17 +242,5 @@ public static int GetLocalControllerBatteryPercent(Controller controllerMask = C
 }
 ```
 
-# QVR Event
 
-In the VR program, you can monitor events to process the corresponding logic.
-
-The enumeration of events is as follows:
-
-- Device input event: `QVREventType.DEVICE_INPUT_EVENT`
-- Device input event (with value): `QVREventType.DEVICE_INPUT_EVENT_VALUE`
-
-Sample:
-
-- Listening Events: `QVREvent.AddListener (string message, EventCallBack callback)`
-- Remove Listening Events: `QVREvent.RemoveListener (string message, EventCallBack callback)`
 
