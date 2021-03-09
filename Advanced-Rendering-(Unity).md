@@ -7,6 +7,8 @@ FFR refers to fixing the focus of the field of view at the center of the viewpor
 
 Turn on and configure the "Foveated Rendering" option as shown below SvrManager.cs component in SvrCamera object:
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/advanced.rendering.ffr.unity.png)
+
 The higher the Foveation Level, the higher the efficiency, but the further away from the focus, the more pixels are lost. Med level is recommended.
 
 * **Low Level**: Foveation Gain=(2,2), Foveation Area=0, Foveation Minimum=0.125
@@ -22,6 +24,9 @@ The compositor layer allows you to render certain forms of content, such as text
 > Note: When using Overlay, observe nearby objects to block distant objects, otherwise it may cause discomfort or slight shaking.
 
 "VR compositor layer" only needs to hang the SvrOverlay.cs script (path: Assets/QYVRSDK/SVR/Scripts/SvrOverlay.cs) in the Hierarchy view of the Unity Editor to the created GameObject, and the related properties are set as follows:
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/advanced.rendering.overlay.unity.png)
+
 
 # Vulkan Graphic API
 
