@@ -38,6 +38,8 @@ The specific steps to open Vulkan settings are as follows:
 2. Find Other Settings, tick off the Auto Graphic API option, and add Vulkan under Graphic API.
 3. Arrange Vulkan on top of OpenGLES under Graphic API.
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/advanced.rendering.vulkan.unity.png)
+
 > Known issues
 > - In our performance test, it was found that the Vulkan API is roughly equivalent to OpenGL ES performance. There may be some improvements in the performance of some games. If your application uses Vulkan but the performance is reduced compared to OpenGL ES, please submit it as an error to our team, we will evaluate and fix accordingly.
 > - Vulkan API is currently an experimental function, which may cause interruption or crash of the application. This will be solved before the official release. If your application has no issues after using Vulkan, we encourage you to upgrade your project to Vulkan.
