@@ -6,7 +6,7 @@
 * [Controller](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/QVR_Input-(Unity))
 * [Virtual Keyboard](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Virtual-Keyboard-(Unity))
 * [Audio](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Audio-(Unity))
-* Advanced Rendering
+* [Advanced Rendering](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Advanced-Rendering-(Unity))
 * Downloads
 
 # Unreal Engine
