@@ -36,7 +36,7 @@ The SDK is provided in the UnityPackage, and the developer can see the following
 **Step 5**: Delete the Main Camera, and create an object.
 
 **Step 6**: Simulation Run.
-* Click the Run button, and use the single camera mode in the editor.
+* Click the Run button in the Unity editor.
 
 **Step 7**: Built Package
 * Modify the configuration as follows:
