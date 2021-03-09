@@ -1,6 +1,6 @@
 Welcome to QIYU-3 Developer SDK.
 
-# SDK architecture
+# SDK Architecture
 QIYU-3 SDK architecture is shown in the following figure:
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/home.about.architecture.sdk.2.png)
 
