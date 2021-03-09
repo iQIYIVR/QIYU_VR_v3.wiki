@@ -1,5 +1,7 @@
 The performance check tool requires sdcard write permission, which is set in settings.
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/dev.tools.performance.testing.png)
+
 Turn on performance check and print performance indicators in real time during operation.
 
 - **Enable**: `adb shell setprop persist.sys.qiyi.performance 1`
