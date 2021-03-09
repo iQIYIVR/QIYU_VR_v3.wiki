@@ -4,7 +4,7 @@ The Virtual Input Keyboard is integrated into the QIYU-3 SDK, which is convenien
 
 **Step1**: Import QIYU Unity SDK Package.
 
-> Go to [Get Started](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Getting-Started-with-Unity), Learn how to import Unity Package。
+> Go to [Getting Started Page](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Getting-Started-with-Unity), Learn how to import Unity Package。
 
 **Step2**: Drag the VRInputField prefab into the UI.
 
