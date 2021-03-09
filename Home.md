@@ -13,4 +13,11 @@ The SDK architecture is shown in the following figure:
 4. [Developer Tools](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Performance-Testing-Tools)
 
 # Release Note
-v1-20210308
+
+### Alpha-v1-20210309
+
+- Quick Start Guide Of Unity.
+- Controller API.
+- Advanced Rendering: FFR, Overlay, Vulkan.
+- Plugin: Resonance Audio, Virtual Keyboard.
+- Native SDK: Initialization, IQIYI Account Linking, App Deep Linking, DLC.
