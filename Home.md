@@ -16,6 +16,6 @@ QIYU-3 SDK architecture is shown in the following figure:
 
 - Quick Start Guide Of Unity.
 - Controller QVR Input API.
-- Advanced Rendering: FFR, Overlay, Vulkan.
+- Advanced Rendering: FFR, Overlay.
 - Plugin: Resonance Audio, Virtual Keyboard.
 - Native SDK: Initialization, IQIYI Account Linking, App Deep Linking, DLC.
