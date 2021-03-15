@@ -28,3 +28,7 @@ The compositor layer allows you to render certain forms of content, such as text
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/advanced.rendering.overlay.unity.png)
 
 
+# Vulkan API
+
+Graphics APIs do not support Vulkan for the time being. For OpenGLES2 and OpenGLES3, the developers need to choose according to their needs.
+Multi-thread rendering is supported, Refer to the Unity official document for details: (https://docs.unity3d.com/ScriptReference/SystemInfo-graphicsMultiThreaded.html)
