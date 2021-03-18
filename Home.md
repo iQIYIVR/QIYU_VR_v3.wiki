@@ -12,7 +12,7 @@ QIYU-3 SDK architecture is shown in the following figure:
 
 # Release Note
 
-### Alpha-v1-20210309
+### Alpha-v0.1.0-20210309
 
 - Quick Start Guide Of Unity.
 - Controller QVR Input API.
