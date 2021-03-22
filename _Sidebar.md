@@ -21,6 +21,3 @@ Comming Soon.
 
 # Developer Tools
 * [Performance Testing](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Performance-Testing-Tools)
-
-# Q&A
-* [如何注册成为CP](https://github.com/iQIYIVR/QIYUVR)
