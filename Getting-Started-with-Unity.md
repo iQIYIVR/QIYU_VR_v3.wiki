@@ -52,3 +52,29 @@ Modify the configuration as follows:
 > :warning: **Note**: Scripting Backend > `IL2CPP`
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/getting.started.build.package.unity.png)
+
+
+# FAQ
+
+## 1. The APK is running on Qiyu 3, and a gray screen appears abnormally.
+Reply: 
+Please check _**Project Settings > Other Settings > Rendering**_ to see if Vulkan is checked. Vulkan is not supported in the current version. Please remove vulkan and repackage it.
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/Unity.Get.Started.FAQ.1.jpg)
+
+## 2. `Android.permission.WRITE_EXTERNAL_STORAGE` permission problem occurred during packaging, which failed to package.
+
+Reply:
+If you are compiling and packaging, there is a problem similar to uses-permission `android.permission.WRITE_EXTERNAL_STORAGE permission`, it may be that your configuration environment conflicts with the performance tool that comes with the SDK, we will provide you with the SDK without performance tools Software package.
+
+## 3. After the APK is successfully installed, the application is not displayed on the Qiyu 3 Launcher
+Reply:
+When your project contains SDKs from multiple manufacturers, you need to check whether the **mainfest.xml** has the following attributes: 
+`<category android:name="android.intent.category.LAUNCHER" />`
+Be sure to add this attribute, APKs without LAUNCHER attribute will not be displayed on the Qiyu Launcher.
+
+## 4. How to exit the app
+Reply:
+After adapting the SDK application, click the Home button on the right controller to exit the current application, check the Disabled Home Button Quit property of the _**QVR Main**_ component to remove this function, and it is not checked by default.
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/Unity.Get.Started.FAQ.4.jpg)
