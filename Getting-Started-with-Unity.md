@@ -78,3 +78,13 @@ Reply:
 After adapting the SDK application, click the Home button on the right controller to exit the current application, check the Disabled Home Button Quit property of the _**QVR Main**_ component to remove this function, and it is not checked by default.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/Unity.Get.Started.FAQ.4.jpg)
+
+## 5. After importing the scene, it is found that the scene is reversed
+
+Reply:
+You need to rotate the scene, adjust the direction of the scene, do not modify the sdk preset, otherwise it will affect the overall effect
+
+## 6. Do you need to add _**QVRMain**_ for each scene
+
+Reply:
+No, _**QVRMain**_ is global and will not be destroyed
