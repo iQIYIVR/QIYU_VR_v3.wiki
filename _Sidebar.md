@@ -1,5 +1,5 @@
 # Home
-* [Overview](https://github.com/iQIYIVR/QIYU_VR_v3/wiki)
+* [Overview & Release Note](https://github.com/iQIYIVR/QIYU_VR_v3/wiki)
 
 # Unity
 * [Getting Started & FAQ](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Getting-Started-with-Unity)
