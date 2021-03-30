@@ -12,7 +12,15 @@ QIYU-3 SDK architecture is shown in the following figure:
 
 # Release Note
 
-### Alpha-v0.1.0-20210309
+### Alpha-v0.2-20210326
+
+- Support multi-scene camera placement;
+- Support HUD lock;
+- Added Tracked Pose Driver script;
+- Support the Controller model can be replaced;
+
+
+### Alpha-v0.1-20210309
 
 - Quick Start Guide Of Unity.
 - Controller QVR Input API.
