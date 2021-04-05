@@ -9,3 +9,7 @@
 # Controllers Connecting, Re-Pair
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/How.to.use.controller.connect.re-pair.png)
+
+# Note
+
+* If the device is connected to a charger or a computer, the device will automatically power on when it is turned off.
