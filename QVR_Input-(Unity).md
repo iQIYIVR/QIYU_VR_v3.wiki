@@ -1,8 +1,5 @@
 QVR_ Input encapsulates all the device input API, currently includes the input API of controllers.
 
-# Default Controller Input Mapping
-![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/img.qiyu3.controllers.frame.png)
-
 # QVR Event
 
 In the VR program, you can monitor events to process the corresponding logic.
@@ -27,6 +24,10 @@ These sets of controls are exposed through enumerations defined by QVRInput as f
 * The main hand with rays is used by default: `QVRInput.Controller.Default`
 
 ### Physical Key Enumeration
+
+> Default Controller Input Mapping
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/img.qiyu3.controllers.frame.png)
 
 * Trigger Button: `QVRInput.VirtualButton.Trigger`
 * Grap Button: `QVRInput.VirtualButton.Grip`
