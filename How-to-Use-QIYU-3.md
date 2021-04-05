@@ -12,4 +12,4 @@
 
 # Note
 
-* If the device is connected to a :electric_plug: charger or a :computer: computer, the device will :arrows_counterclockwise: automatically power on when it is turned off.
+* If the DevKit is connected to a :electric_plug: charger or a :computer: computer, the DevKit will :arrows_counterclockwise: automatically power on when it is turned off.
