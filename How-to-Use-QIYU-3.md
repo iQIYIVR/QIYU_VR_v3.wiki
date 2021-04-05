@@ -6,7 +6,7 @@
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/How.to.use.power.on.off.png)
 
-# Controllers Connecting, Re-Pair
+# Controllers Connecting, Re-Pairing
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/How.to.use.controller.connect.re-pair.png)
 
