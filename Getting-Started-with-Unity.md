@@ -18,13 +18,15 @@ Development Software:
 
 **Step 2**: Modify the platform to the Android platform.
 
-> :warning: **Note**: Build > Player Settings > XR Settings > Virtual Reality Supported Option not selected.
+> :warning: Build > Player Settings > XR Settings > Virtual Reality Supported Option not selected.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/getting.started.switch.platform.unity.png)
 
 **Step 3**: Import QIYU Unity SDK Package.
 
 The SDK is provided in the UnityPackage, and the developer can see the following directories after importing:
+
+> Prior to submitting your application to the QIYU Developer Platform, the QIYU SDK must be initialized according to :point_right: [SDK Initialization](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/SDK-Initialization)
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/introduction.unity.package.directory.png)
 
