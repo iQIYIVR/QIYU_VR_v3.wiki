@@ -41,18 +41,34 @@ The SDK is provided in the UnityPackage, and the developer can see the following
 
 **Step 5**: Delete the Main Camera, and create an object.
 
-> :warning: **Note**: In the UI system, set the value of the Canvas EventCamer property to the EventCamera object of QVRMain.
+> :warning: In the UI system, set the value of the Canvas EventCamer property to the EventCamera object of QVRMain.
 
 **Step 6**: Simulation Run.
 Click the Run button in the Unity editor.
 
 **Step 7**: Built Package
 Modify the configuration as follows:
+Open Unity Editor > Edit > Project Settings, Set according to the following parameters.
 
-> :warning: **Note**: Scripting Backend > `IL2CPP`
+> :warning: Scripting Backend > `IL2CPP`
 
-![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/getting.started.build.package.unity.png)
+> :warning: Player > Other Settings > Graphics APIs, remove Vulkan API.
 
+> :warning: Minimum API Level = Android 8.0
+
+> :warning: Scripting Backend = IL2CPP
+
+> :warning: Api Compatibility Level = .NET 4.x
+
+> :warning: Target Architectures = ARM64
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/FAQ.Bug.Solution.Gray.Display.1.png)
+
+# **Note**
+
+When you  build the project, you need to check whether the `mainfest.xml` has the following attributes: 
+`<category android:name="android.intent.category.LAUNCHER" />`
+Be sure to add this attribute, APKs without LAUNCHER attribute will not be displayed on the Qiyu Home.
 
 # FAQ
 
