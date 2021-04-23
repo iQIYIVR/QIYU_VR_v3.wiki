@@ -5,10 +5,10 @@ Welcome to QIYU-3 Developer SDK.
 ### Alpha-v0.3-20210419
 
 - Support HDR Pipeline
-- Support OnApplicationPause to pause the game
+- Support `OnApplicationPause` to pause the game
 - Support automatic configuration of Unity Project Setting when importing SDK Package
 - Support saving the main hand
-- Support Performance Tool with script:  adb shell setprop persist.sys.qiyi.performance 1, and reboot the device.
+- Support Performance Tool with script:  `adb shell setprop persist.sys.qiyi.performance 1`, and reboot the device.
 - Support sports data statistics, APP usage time statistics
 - Fix the bug that the ray cannot move after the Controller model is hidden
 - Improve Deep Linking functions
