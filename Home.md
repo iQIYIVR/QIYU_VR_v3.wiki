@@ -2,6 +2,15 @@ Welcome to QIYU-3 Developer SDK.
 
 # Release Note
 
+### Alpha-v0.4-20210430
+
+- Added ray for each controller
+- Added automatic generation of AndroidManifast.xml and apk automatic addition of version number and launcher attributes
+- Optimize the replacement logic of the controller model
+- Fix the bug that the controller and ray materials are abnormal after the URP rendering pipeline project is imported into SDK
+- Fix the bug that clicking on the screenshot after the Home button returns will cause a gray screen
+- Fix thebug of location confusion caused by scene switching
+
 ### Alpha-v0.3-20210419
 
 - Support HDR Pipeline
