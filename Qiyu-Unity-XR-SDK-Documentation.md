@@ -125,10 +125,11 @@ Build and Run on Qiyu 3 Device.
 Based on UnityXR Plug-in Framework (https://docs.unity3d.com/Manual/XR.html)，
 Qiyu UnityXR SDK supports the subsystems and APIs as below:
 
-* XRDisplaySubsystem https://docs.unity3d.com/Manual/xrsdk-display.html
-* XRInputSubsystem https://docs.unity3d.com/Manual/xrsdk-input.html
-* XRNodeState https://docs.unity3d.com/ScriptReference/XR.XRNodeState.html 
-* XRSettings https://docs.unity3d.com/ScriptReference/XR.XRSettings.html 
+| XRDisplaySubsystem  |https://docs.unity3d.com/Manual/xrsdk-display.html               | 
+| :--------------     | :-----------------------------------                            |  
+| XRInputSubsystem    | https://docs.unity3d.com/Manual/xrsdk-input.html                | 
+| XRNodeState         | https://docs.unity3d.com/ScriptReference/XR.XRNodeState.html    |        
+| XRSettings          | https://docs.unity3d.com/ScriptReference/XR.XRSettings.html     |          
 
 ## 4.2 XRRig
 This guide introduces the Unity XR Rig Prefab and its features.
@@ -329,6 +330,7 @@ QiyuBoundary class provide more boundary APIs for developers to use.
 # 6. Platform Solution
 6.1 Initialization
 Initialization is required when you use platform features.
+
 API：
 ```
 /// <summary> 
@@ -380,6 +382,7 @@ You should initialize SDK firstly to verify identity which is required when you 
 ```
 ## 6.2 Account Linking
 Get the account status and information of the Qiyu user in the application.
+
 API：
 ```
 /// <summary> 
@@ -443,6 +446,7 @@ When you have high-quality content to recommend in the device, please upload the
 ### 6.3.2 Case 2
 When you have two separate applications, for example, a single-player game and a multi-player game. If these two apps have deep linking, users can join the multiplayer app from the single-player app.
 Deep linking requires integration between the requesting application and the target application.The following sections describe the implementation required for both applications.
+
 API：
 ```
 /// <summary> 
@@ -484,6 +488,7 @@ When your Apk is too large and the download cost for users is too high, for exam
 At the same time, the DLC is associated with the Apk version, so the DLC under the Apk version can be updated at any time without updating the Apk. It's very helpful to reduce the user's download and update cost.
 - Query DLC
 1. After uploaded DLC，you can call GetAppUpdateInfo query DLC info.
+
 API：
 ```
 /// <summary> 
