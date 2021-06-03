@@ -143,6 +143,7 @@ Fig 4.5 Qiyu 3 Controller
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.6Qiyu%203%20Controller%20Config.png)
 
 Fig 4.6 Qiyu 3 Controller Config
+
 ### 4.4.3 VR Input Keyboard
 SDK provides a VR input keyboard, which helps developers to place virtual keyboards in their applications.
 1. Drag the VrinputField Prefab into the UI.
@@ -152,38 +153,45 @@ SDK provides a VR input keyboard, which helps developers to place virtual keyboa
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.7VR%20Input%20Keyboard.png)
 
 Fig 4.7 VR Input Keyboard
+
 4. You can adjust the sensitivity parameters if needed. In order to improve the keyboard operation experience, it is recommended that the gamepad button threshold should be 0.5 in Device-based mode.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.8XR%20Controller%20Inspector.png)
 
 Fig 4.8 XR Controller Inspector
+
 5. Set the left and right hand input. If you only need to use one, you can set the other value to NULL.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.9Keyboard%20Script.png)
 
 Fig 4.9 Keyboard Script
+
 6. (Required)"Active Input Handling" in "ProjectSettings" must be set to "Both".
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.10Active%20Input%20Handling%20Settings.png)
 
 Fig 4.10 Active Input Handling Settings
+
 ## 4.5 Audio
 This guide introduces VR audio experiences in Unity.
 ### 4.5.1 Unity AudioSource
 - Add "AudioSource" component, and set Spatial Audio.
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.11.1Spatializer%20Plugin%20settings.png)
+
 - You can configure third-party audio plug-ins in ProjectSettings. You can download "ResonanceAudio" and import it into the project.
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.11.2Spatializer%20Plugin%20settings.png)
 
 ### 4.5.2 Resonance Audio
 Resonance Audio is a multi-platform spatial Audio SDK that provides high-fidelity, powerful spatial Audio technology. It is a great help for real-life VR gaming and video experiences.
  The download link is https://resonance-audio.github.io/resonance-audio/develop/unity/getting-started
 
-![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.11.1Spatializer%20Plugin%20settings.png)
-![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.11.2Spatializer%20Plugin%20settings.png)
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.11.3Spatializer%20Plugin%20settings.png)
 
 Fig 4.11 Spatializer Plugin settings
-4.6 Advanced Rendering
+
+## 4.6 Advanced Rendering
 This guide introduces advanced rendering features that can help improve app performance.
 ### 4.6.1 Foveation Rendering
 Foveated rendering can optimize the ability to render scenes by providing high resolution for the center of the field of view, and greatly reducing peripheral views the details of the scene. This reduces the GPU load as a result of the reduction in pixel shading requirements. FR can dramatically increase performance, improving the image show in the headset. 
@@ -191,11 +199,13 @@ Foveated rendering can optimize the ability to render scenes by providing high r
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.12Foveation%20Rendering%20Model%20and%20Parameters.png)
 
 Fig 4.12 Foveation Rendering Model and Parameters
+
 "Foveated Rendering" option as shown in the image below. Choose a Foveation Level other than “None” and then foveated rendering is enabled.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.13Foveation%20Rendering%20Settings.png)
 
 Fig 4.13 Foveation Rendering Settings
+
 The higher the Foveation Level, the higher the FPS, but the more the pixel loss, which will affect the clarity of the edge area, please choose the appropriate Level according to the rendering needs. Developers can also set the fixation rendering level and parameters through the APIs provided in 5.1 FR APIs.
 ### 4.6.2 Multi View (Single Pass)
 With Single Pass Stereo rendering (https://docs.unity3d.com/Manual/SinglePassStereoRendering.html), objects are rendered once to the left eye buffer, then duplicated to the right buffer automatically with appropriate modifications for vertex position and view-dependent variables such as reflection. It primarily reduces CPU usage, and the GPU performance is unchanged largely. If your application is CPU-bound or draw call bound, we strongly recommend using Single Pass Stereo rendering to improve performance. 
@@ -214,6 +224,7 @@ You can enable "Vulkan" as follow:
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.15%20Enable%20Vulkan.png)
 
 Fig 4.15 Enable Vulkan
+
 Known Issues
 - In our performance tests, we found that the Vulkan API is roughly equivalent to OpenGL ES performance. There may be some performance improvements for some games. If your application has a performance drop when using Vulkan compared to OpenGL ES, please submit an error to us and we will evaluate a fix.
 - The Vulkan API is currently an experimental feature that can may cause an application to break or crash. If your application does not experience problems using Vulkan, we encourage you to upgrade your project to Vulkan.
@@ -231,42 +242,53 @@ If you need to add additional content (such as permissions) to the Manifest file
 # 5. Reference
 ## 5.1 Foveation Rendering
 - Set Foveation Level
+
 ```Utils.SetFoveationLevel((int)FoveationLevel.High);```
 
 - Set Foveation Parameters 
+
 ```Utils.SetFoveationParamets(30,30,30,30);```
 
 ## 5.2 Boundary APIs
 ### 5.2.1 UnityXR
 UnityXR provides the following APIs:
 - Gets the list of 3D position values that represents the SDK-set boundary.
+
 ```UnityEngine.XR.InputDevices.GetDeviceAtXRNode(UnityEngine.XR.XRNode.Head).subsystem.TryGetBoundaryPoints(List<Vector3> boundaryPoints)```
 
 - An event that takes the delegate instance that the XRInputSubsystem calls when it changes its tracking boundary.
+
 ```UnityEngine.XR.InputDevices.GetDeviceAtXRNode(UnityEngine.XR.XRNode.Head).subsystem.boundaryChanged```
 
 ### 5.2.2 Qiyu
 QiyuBoundary class provide more boundary APIs for developers to use.
 - Get whether the boundary is a custom type
+
 ```public bool GetConfigured()```
 
 - Return testing results of nodes relative to the boundary
+
 ```public BoundaryTestResult TestNode(Node node)```
 
 - Return testing results of arbitrary points relative to the boundary
+
 ```public QiyuBoundary.BoundaryTestResult TestPoint(Vector3 point)```
 
 - Gets an array of 3D position values of boundary
+
 ```public Vector3[] GetGeometry()```
 
 - Get the dimensions of boundary
+
 ```public Vector3 GetDimensions()```
 
 - Get whether the boundary is visible or not
+
 ```public bool GetVisible()```
 
 - Set weather the boundary is always visible
  (Note: User configuration of boundary in system settings will overwrite this interface’s action)
+
 ```public void SetVisible(bool value)```
 
 # 6. Platform Solution
