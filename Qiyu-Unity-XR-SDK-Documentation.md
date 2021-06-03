@@ -9,10 +9,13 @@ This document introduces how to use Qiyu Unity XR SDK to create VR applications 
 - High-quality 3D audio, providing plug-ins for digital audio workstations.
 - DLC upload and download service free of charge, to minimize APK sizes for developers
 ## 1.3 System Requirements
-| Asset name      | Must pass | 
-| :-------------- | :-------- | 
-| icon            | yes       | 
-| App Cover       | yes       | 
+| Supported Software|                                      | 
+| :--------------   | :----------------------------------- | 
+| Unity Editor      | Unity 2019.4.22f1 and above          | 
+| Android SDK       | API Level 26 (Android 8.0) and above | 
+| JDK               | 1.8.0 and above                      | 
+| Supported Devices |                                      | 
+| QIYU-3            |                                      | 
 ## 1.4 SDK Package directory description
 The SDK is provided in the zip, and the developer can see the following directories after importing:
 
@@ -32,36 +35,53 @@ Prerequisites
 - We assume that you have an understanding of what virtual reality is and the terms it uses. If not, check the Unity glossary.
 - Before using the QIYU VR SDK, we highly recommend that you to read Unity’s XR document, then correctly install the Unity Editor and ADB debugging tools.
 ### Step 1: Open Unity Editor, and create a new 3D project
+
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.1Create%20a%20project.png)
+
 Fig 3.1 Create a project
 ### Step 2: Modify the platform to the Android platform
+
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.2Switch%20Platform.png)
+
 Fig 3.2  Switch Platform
 ### Step 3: Import SDK
 Menu -> Window -> PackageManager, Click Add -> Add package from disk,Select package.json, and import SDK.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.3.1Import%20SDK-1.png)
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.3.2Import%20SDK-2.png)
+
 Fig 3.3 Import SDK
 ### Step 4: Click "Yes" after import SDK, and Enable "Unity new input System". Then, Unity Editor will restart. Please just wait a moment. 
+
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.4Enable%20Unity%20new%20input%20System.png)
+
 Fig 3.4 Enable Unity new input System
 ### Step 5：After Import, "Qiyu XR Plugin" will be displayed in packageManager. If necessary, click "Import Into Project" to import our Sample Project.
+
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.5Import%20Samples.png)
+
 Fig 3.5 Import Samples
 ### Step 6：Create a new scene, and create a XRRig gameobject. Please refer to the 4.1UnityXR.
+
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.6Create%20XR%20Rig.png)
+
 Fig 3.6 Create XR Rig
 ### Step 7：Enable "Qiyu" in ProjectSettings—>XRPlug-in Management is required.
+
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.7Enable%20Qiyu.png)
+
 Fig 3.7 Enable Qiyu
 ### Step 8：Click "Menu/Qiyu/Modify Player Settings", and it can be set to the recommended configuration automatically.
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.8Menu%20Functions.png)
 
 Fig 3.8 Menu Functions
 
 
  Table 3.1 Recommended Configuration
 ### Step 9：If you need a custom AndroidManifast.xml file, click "Qiyu->Tools->Create AndroidManifast" to create a default xml file and modifies it.When not needed, you can click the Delete button to Delete the file.
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.9%20Create%20AndroidManifast.png)
 
 Fig 3.9 Create AndroidManifast
 ### Step 10：Build and Run on Qiyu 3 Device.
@@ -73,10 +93,12 @@ Qiyu UnityXR SDK supports the subsystems and APIs as below:
 * XRDisplaySubsystem https://docs.unity3d.com/Manual/xrsdk-display.html
 * XRInputSubsystem https://docs.unity3d.com/Manual/xrsdk-input.html
 * XRNodeState https://docs.unity3d.com/ScriptReference/XR.XRNodeState.html 
-* XRSettingshttps://docs.unity3d.com/ScriptReference/XR.XRSettings.html 
+* XRSettings https://docs.unity3d.com/ScriptReference/XR.XRSettings.html 
 
 ## 4.2 XRRig
 This guide introduces the Unity XR Rig Prefab and its features.
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.1%20XR%20Rig%20Inspector.png)
 
 Fig 4.1 XR Rig Inspector 
 ### 4.2.1 Tracking Origin Mode
@@ -88,7 +110,11 @@ Note: For use of XR Rig in multi-scenes app, refer to 7.1 XRRig Notes
 This guide introduces some common features that Qiyu provides for developers. 
 Drag the QiyuManager Prefab into the scene if you need.
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.2QiyuManager%20Prefab.png)
+
 Fig 4.2 QiyuManager Prefab
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.3QiyuManager%20Inspector.png)
 
 Fig 4.3 QiyuManager Inspector
 ### 4.3.1 Foveation Level
@@ -98,6 +124,8 @@ A value of 1.0(recommended) will use the default eye texture resolution specifie
 ### 4.3.3 Switch to 3Dof Mode
 - HMD 3Dof：Select "MainCamera" under XRRig, and set "Rotation Only" in "Tracking Type".
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.4.1Switch%20to%20HMD%203Dof%20Mode.png)
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.4.2Switch%20to%20HMD%203Dof%20Mode.png)
 
 Fig 4.4 Switch to HMD 3Dof Mode 
 - Controller 3Dof：Call the API Utils.SetTrackingPosition(false).
@@ -108,7 +136,11 @@ UnityEngine.XR.InputDevices provide Cross-platform XR controller input. The XR I
 ### 4.4.2 Qiyu 3 Controller
 If you want to use the Qiyu 3 Controller models in the scene, please drag QIYI3_Handle to specify location of XRcontroller.
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.5Qiyu%203%20Controller.png)
+
 Fig 4.5 Qiyu 3 Controller
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.6Qiyu%203%20Controller%20Config.png)
 
 Fig 4.6 Qiyu 3 Controller Config
 ### 4.4.3 VR Input Keyboard
@@ -117,14 +149,22 @@ SDK provides a VR input keyboard, which helps developers to place virtual keyboa
 2. Click the component to pop up the virtual keyboard.
 3. Please refer to the "SGKeyboard.Unity" sample scene.
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.7VR%20Input%20Keyboard.png)
+
 Fig 4.7 VR Input Keyboard
 4. You can adjust the sensitivity parameters if needed. In order to improve the keyboard operation experience, it is recommended that the gamepad button threshold should be 0.5 in Device-based mode.
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.8XR%20Controller%20Inspector.png)
 
 Fig 4.8 XR Controller Inspector
 5. Set the left and right hand input. If you only need to use one, you can set the other value to NULL.
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.9Keyboard%20Script.png)
+
 Fig 4.9 Keyboard Script
 6. (Required)"Active Input Handling" in "ProjectSettings" must be set to "Both".
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.10Active%20Input%20Handling%20Settings.png)
 
 Fig 4.10 Active Input Handling Settings
 ## 4.5 Audio
@@ -138,20 +178,30 @@ This guide introduces VR audio experiences in Unity.
 Resonance Audio is a multi-platform spatial Audio SDK that provides high-fidelity, powerful spatial Audio technology. It is a great help for real-life VR gaming and video experiences.
  The download link is https://resonance-audio.github.io/resonance-audio/develop/unity/getting-started
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.11.1Spatializer%20Plugin%20settings.png)
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.11.2Spatializer%20Plugin%20settings.png)
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.11.3Spatializer%20Plugin%20settings.png)
+
 Fig 4.11 Spatializer Plugin settings
 4.6 Advanced Rendering
 This guide introduces advanced rendering features that can help improve app performance.
 ### 4.6.1 Foveation Rendering
 Foveated rendering can optimize the ability to render scenes by providing high resolution for the center of the field of view, and greatly reducing peripheral views the details of the scene. This reduces the GPU load as a result of the reduction in pixel shading requirements. FR can dramatically increase performance, improving the image show in the headset. 
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.12Foveation%20Rendering%20Model%20and%20Parameters.png)
+
 Fig 4.12 Foveation Rendering Model and Parameters
 "Foveated Rendering" option as shown in the image below. Choose a Foveation Level other than “None” and then foveated rendering is enabled.
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.13Foveation%20Rendering%20Settings.png)
 
 Fig 4.13 Foveation Rendering Settings
 The higher the Foveation Level, the higher the FPS, but the more the pixel loss, which will affect the clarity of the edge area, please choose the appropriate Level according to the rendering needs. Developers can also set the fixation rendering level and parameters through the APIs provided in 5.1 FR APIs.
 ### 4.6.2 Multi View (Single Pass)
 With Single Pass Stereo rendering (https://docs.unity3d.com/Manual/SinglePassStereoRendering.html), objects are rendered once to the left eye buffer, then duplicated to the right buffer automatically with appropriate modifications for vertex position and view-dependent variables such as reflection. It primarily reduces CPU usage, and the GPU performance is unchanged largely. If your application is CPU-bound or draw call bound, we strongly recommend using Single Pass Stereo rendering to improve performance. 
 You can select "MultiView" in Project Settings->XR Plug-in Management ->Qiyu. MultiView takes effect globally.
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.14MultiView%20Option.png)
 
 Fig 4.14 MultiView Option
 ### 4.6.3 Vulkan 
@@ -161,6 +211,8 @@ You can enable "Vulkan" as follow:
 2. Open Other Settings，and disable Auto Graphic API. Add Vulkan in Graphic APIs List.
 3. Place Vulkan on top of OpenGLES.
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.15%20Enable%20Vulkan.png)
+
 Fig 4.15 Enable Vulkan
 Known Issues
 - In our performance tests, we found that the Vulkan API is roughly equivalent to OpenGL ES performance. There may be some performance improvements for some games. If your application has a performance drop when using Vulkan compared to OpenGL ES, please submit an error to us and we will evaluate a fix.
@@ -168,6 +220,8 @@ Known Issues
 - The Vulkan API does NOT support MutilView and Foveation Rendering right now.
 ## 4.7 Menu features
 This guide introduces some functions provided in Menu-Qiyu which can simplify some developer 's work.
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.16Menu%20Functions.png)
 
 Fig 4.16 Menu Functions
 ### 4.7.1 Modify Player Setting
