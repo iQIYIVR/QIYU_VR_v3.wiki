@@ -13,12 +13,9 @@
 # Unreal Engine
 Comming Soon.
 
-# Native
+# Platform Solution
 
 * [SDK Initialization](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/SDK-Initialization)
 * [IQIYI Account Linking](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/IQIYI-Account-Linking)
 * [App Deep Linking](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/App-Deep-Linking)
 * [Downloadable Content (DLC)](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Downloadable-Content-(DLC))
-
-# Developer Tools
-* [Performance Testing](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Performance-Testing-Tools)
