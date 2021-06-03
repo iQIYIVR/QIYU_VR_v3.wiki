@@ -1,0 +1,441 @@
+# 1. Unity XR SDK
+## 1.1 Overview
+This document introduces how to use Qiyu Unity XR SDK to create VR applications running on the QIYU all-in-one device, in Unity.
+## 1.2 Key Features
+- Provide VR application development SDK which based on UnityXR Plug-in Framework.
+- The QIYU tracking system is an advanced inside-out tracking system, with mm level precision.
+- The QIYU Controller is 6-DOF controller, realizing intuitive and natural hand simulation.
+- Advanced Rendering Features such as Singlepass, Foveated Rendering, Vulkan increase performance.
+- High-quality 3D audio, providing plug-ins for digital audio workstations.
+- DLC upload and download service free of charge, to minimize APK sizes for developers
+## 1.3 System Requirements
+
+## 1.4 SDK Package directory description
+The SDK is provided in the zip, and the developer can see the following directories after importing:
+
+- Assets folder: Models, Materials, Shaders of SDK
+- Editor folder: Editor Tools of SDK
+- Rumtime folder: Scripts of SDK
+- Samples folder: Samples of SDK
+- package.json: SDK package manifest file. Entry to import the SDK
+
+# 2. Qiyu 3 VR Headset
+Qiyu 3 is our second independent all-in-one 6-DOF VR headset, which can be used with two 6-DOF controllers named Qiyu Controller. Device Specs are as below:
+
+# 3. Getting Started
+Learn how to import SDK Package and do basic testing for your environment.
+Prerequisites
+- We assume that you have an understanding of what virtual reality is and the terms it uses. If not, check the Unity glossary.
+- Before using the QIYU VR SDK, we highly recommend that you to read Unity’s XR document, then correctly install the Unity Editor and ADB debugging tools.
+### Step 1: Open Unity Editor, and create a new 3D project
+
+Fig 3.1 Create a project
+### Step 2: Modify the platform to the Android platform
+
+Fig 3.2  Switch Platform
+### Step 3: Import SDK
+Menu -> Window -> PackageManager, Click Add -> Add package from disk,Select package.json, and import SDK.
+
+
+Fig 3.3 Import SDK
+### Step 4: Click "Yes" after import SDK, and Enable "Unity new input System". Then, Unity Editor will restart. Please just wait a moment. 
+
+Fig 3.4 Enable Unity new input System
+### Step 5：After Import, "Qiyu XR Plugin" will be displayed in packageManager. If necessary, click "Import Into Project" to import our Sample Project.
+
+Fig 3.5 Import Samples
+### Step 6：Create a new scene, and create a XRRig gameobject. Please refer to the 4.1UnityXR.
+
+Fig 3.6 Create XR Rig
+### Step 7：Enable "Qiyu" in ProjectSettings—>XRPlug-in Management is required.
+
+Fig 3.7 Enable Qiyu
+### Step 8：Click "Menu/Qiyu/Modify Player Settings", and it can be set to the recommended configuration automatically.
+
+Fig 3.8 Menu Functions
+
+
+ Table 3.1 Recommended Configuration
+### Step 9：If you need a custom AndroidManifast.xml file, click "Qiyu->Tools->Create AndroidManifast" to create a default xml file and modifies it.When not needed, you can click the Delete button to Delete the file.
+
+Fig 3.9 Create AndroidManifast
+### Step 10：Build and Run on Qiyu 3 Device.
+# 4. Function Introduction
+## 4.1 UnityXR
+Based on UnityXR Plug-in Framework (https://docs.unity3d.com/Manual/XR.html)，
+Qiyu UnityXR SDK supports the subsystems and APIs as below:
+
+* XRDisplaySubsystem https://docs.unity3d.com/Manual/xrsdk-display.html
+* XRInputSubsystem https://docs.unity3d.com/Manual/xrsdk-input.html
+* XRNodeState https://docs.unity3d.com/ScriptReference/XR.XRNodeState.html 
+* XRSettingshttps://docs.unity3d.com/ScriptReference/XR.XRSettings.html 
+
+## 4.2 XRRig
+This guide introduces the Unity XR Rig Prefab and its features.
+
+Fig 4.1 XR Rig Inspector 
+### 4.2.1 Tracking Origin Mode
+Sets the tracking origin type.
+Device: tracks the position and orientation relative to the device’s position.
+Floor: tracks the position and orientation relative to the floor, based on the user’s standing height as specified in Device.
+Note: For use of XR Rig in multi-scenes app, refer to 7.1 XRRig Notes
+## 4.3 QiyuManager
+This guide introduces some common features that Qiyu provides for developers. 
+Drag the QiyuManager Prefab into the scene if you need.
+
+Fig 4.2 QiyuManager Prefab
+
+Fig 4.3 QiyuManager Inspector
+### 4.3.1 Foveation Level
+Refer to 4.6.1 Foveation Rendering for more details.
+### 4.3.2 Eye Resolution Scale Factor
+A value of 1.0(recommended) will use the default eye texture resolution specified by the XR device. Values less than 1.0 will use lower resolution eye textures, which may improve performance at the expense of a less sharp image. Values greater than 1.0 will use higher resolution eye textures, resulting in a potentially sharper image at a cost to performance and increased memory usage. Please not exceed 1.5.
+### 4.3.3 Switch to 3Dof Mode
+- HMD 3Dof：Select "MainCamera" under XRRig, and set "Rotation Only" in "Tracking Type".
+
+
+Fig 4.4 Switch to HMD 3Dof Mode 
+- Controller 3Dof：Call the API Utils.SetTrackingPosition(false).
+## 4.4 Input
+This guide introduces the input interaction capabilities supported by the SDK.
+### 4.4.1 UnityXR Input
+UnityEngine.XR.InputDevices provide Cross-platform XR controller input. The XR Interaction Toolkit package(https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@0.9/manual/index.html)  is a high-level, component-based, interaction system. It provides a framework that makes 3D and UI interactions available from Unity input events.
+### 4.4.2 Qiyu 3 Controller
+If you want to use the Qiyu 3 Controller models in the scene, please drag QIYI3_Handle to specify location of XRcontroller.
+
+Fig 4.5 Qiyu 3 Controller
+
+Fig 4.6 Qiyu 3 Controller Config
+### 4.4.3 VR Input Keyboard
+SDK provides a VR input keyboard, which helps developers to place virtual keyboards in their applications.
+1. Drag the VrinputField Prefab into the UI.
+2. Click the component to pop up the virtual keyboard.
+3. Please refer to the "SGKeyboard.Unity" sample scene.
+
+Fig 4.7 VR Input Keyboard
+4. You can adjust the sensitivity parameters if needed. In order to improve the keyboard operation experience, it is recommended that the gamepad button threshold should be 0.5 in Device-based mode.
+
+Fig 4.8 XR Controller Inspector
+5. Set the left and right hand input. If you only need to use one, you can set the other value to NULL.
+
+Fig 4.9 Keyboard Script
+6. (Required)"Active Input Handling" in "ProjectSettings" must be set to "Both".
+
+Fig 4.10 Active Input Handling Settings
+## 4.5 Audio
+This guide introduces VR audio experiences in Unity.
+### 4.5.1 Unity AudioSource
+- Add "AudioSource" component, and set Spatial Audio.
+
+- You can configure third-party audio plug-ins in ProjectSettings. You can download "ResonanceAudio" and import it into the project.
+
+### 4.5.2 Resonance Audio
+Resonance Audio is a multi-platform spatial Audio SDK that provides high-fidelity, powerful spatial Audio technology. It is a great help for real-life VR gaming and video experiences.
+ The download link is https://resonance-audio.github.io/resonance-audio/develop/unity/getting-started
+
+Fig 4.11 Spatializer Plugin settings
+4.6 Advanced Rendering
+This guide introduces advanced rendering features that can help improve app performance.
+### 4.6.1 Foveation Rendering
+Foveated rendering can optimize the ability to render scenes by providing high resolution for the center of the field of view, and greatly reducing peripheral views the details of the scene. This reduces the GPU load as a result of the reduction in pixel shading requirements. FR can dramatically increase performance, improving the image show in the headset. 
+
+Fig 4.12 Foveation Rendering Model and Parameters
+"Foveated Rendering" option as shown in the image below. Choose a Foveation Level other than “None” and then foveated rendering is enabled.
+
+Fig 4.13 Foveation Rendering Settings
+The higher the Foveation Level, the higher the FPS, but the more the pixel loss, which will affect the clarity of the edge area, please choose the appropriate Level according to the rendering needs. Developers can also set the fixation rendering level and parameters through the APIs provided in 5.1 FR APIs.
+### 4.6.2 Multi View (Single Pass)
+With Single Pass Stereo rendering (https://docs.unity3d.com/Manual/SinglePassStereoRendering.html), objects are rendered once to the left eye buffer, then duplicated to the right buffer automatically with appropriate modifications for vertex position and view-dependent variables such as reflection. It primarily reduces CPU usage, and the GPU performance is unchanged largely. If your application is CPU-bound or draw call bound, we strongly recommend using Single Pass Stereo rendering to improve performance. 
+You can select "MultiView" in Project Settings->XR Plug-in Management ->Qiyu. MultiView takes effect globally.
+
+Fig 4.14 MultiView Option
+### 4.6.3 Vulkan 
+Vulkan is a modern graphics API, in many ways the successor to OpenGL ES. It has numerous benefits, both from an API design perspective, as well as possible performance improvements. Any performance benefits that you might derive from Vulkan will only be of rendering CPU performance, not of GPU performance.
+You can enable "Vulkan" as follow: 
+1. Open Unity Editor -> Build Settings -> Player Settings -> Settings for Android.
+2. Open Other Settings，and disable Auto Graphic API. Add Vulkan in Graphic APIs List.
+3. Place Vulkan on top of OpenGLES.
+
+Fig 4.15 Enable Vulkan
+Known Issues
+- In our performance tests, we found that the Vulkan API is roughly equivalent to OpenGL ES performance. There may be some performance improvements for some games. If your application has a performance drop when using Vulkan compared to OpenGL ES, please submit an error to us and we will evaluate a fix.
+- The Vulkan API is currently an experimental feature that can may cause an application to break or crash. If your application does not experience problems using Vulkan, we encourage you to upgrade your project to Vulkan.
+- The Vulkan API does NOT support MutilView and Foveation Rendering right now.
+## 4.7 Menu features
+This guide introduces some functions provided in Menu-Qiyu which can simplify some developer 's work.
+
+Fig 4.16 Menu Functions
+### 4.7.1 Modify Player Setting
+One-click to modify project configuration to the recommended configuration. Refer to Step 8 of Quick Start for details.
+### 4.7.2 Create/Delete Manifest
+If you need to add additional content (such as permissions) to the Manifest file, click "Menu-Qiyu-tools-Create Manifest" to generate the Manifest file. Refer to Step 9 of Quick Start for details.
+# 5. Reference
+## 5.1 Foveation Rendering
+- Set Foveation Level
+```Utils.SetFoveationLevel((int)FoveationLevel.High);```
+
+- Set Foveation Parameters 
+```Utils.SetFoveationParamets(30,30,30,30);```
+
+## 5.2 Boundary APIs
+### 5.2.1 UnityXR
+UnityXR provides the following APIs:
+- Gets the list of 3D position values that represents the SDK-set boundary.
+```UnityEngine.XR.InputDevices.GetDeviceAtXRNode(UnityEngine.XR.XRNode.Head).subsystem.TryGetBoundaryPoints(List<Vector3> boundaryPoints)```
+
+- An event that takes the delegate instance that the XRInputSubsystem calls when it changes its tracking boundary.
+```UnityEngine.XR.InputDevices.GetDeviceAtXRNode(UnityEngine.XR.XRNode.Head).subsystem.boundaryChanged```
+
+### 5.2.2 Qiyu
+QiyuBoundary class provide more boundary APIs for developers to use.
+- Get whether the boundary is a custom type
+```public bool GetConfigured()```
+
+- Return testing results of nodes relative to the boundary
+```public BoundaryTestResult TestNode(Node node)```
+
+- Return testing results of arbitrary points relative to the boundary
+```public QiyuBoundary.BoundaryTestResult TestPoint(Vector3 point)```
+
+- Gets an array of 3D position values of boundary
+```public Vector3[] GetGeometry()```
+
+- Get the dimensions of boundary
+```public Vector3 GetDimensions()```
+
+- Get whether the boundary is visible or not
+```public bool GetVisible()```
+
+- Set weather the boundary is always visible
+ (Note: User configuration of boundary in system settings will overwrite this interface’s action)
+```public void SetVisible(bool value)```
+
+# 6. Platform Solution
+6.1 Initialization
+Initialization is required when you use platform features.
+API：
+```
+/// <summary> 
+/// Init SDK 
+/// </summary> 
+/// <param name="app_id">APPID</param> 
+/// <param name="developer_id">DeveloperID</param> 
+/// <param name="app_secret">App Secret</param> 
+/// <param name="sign_key">App sign Key</param> 
+public static void InitQiyuSDK(string app_id, string developer_id, string app_secret, string sign_key) 
+{ 
+    QiyuSDKCorePlugins.QVR_InitQiyuSDK(app_id, developer_id, app_secret, sign_key); 
+}
+```
+Parameter:
+- developer_id, app_secret, sign_key
+Generated automatically after the business department assigns you the developer account. Click the developer name to check the infomation after login developer platform.
+- app_id
+Generated automatically after you create a app. The system will generate an unique app_id for each application. 
+Demo：
+```
+      //First, you need to monitor the SDK initialization result 
+        QiyuMessageListener.AddListener(QiyuMessageCode.QiyuSdkInit, ret => 
+        { 
+            QiyuPlugin.MessageResult<QiyuPlugin.SDKInit> msg = ret[0] as QiyuPlugin.MessageResult<QiyuPlugin.SDKInit>; 
+            if (msg.IsSuccess()) 
+            { 
+      
+            }  
+        });
+        
+        //Initialize SDK 
+        QiyuPlugin.InitQiyuSDK( 
+            "70519169", 
+            "820903", 
+            "04c8f3a2d398a09debdb34902f278e2a", 
+            "bc85d655c3416d5abdd98d4f7184fa22");
+```
+You should initialize SDK firstly to verify identity which is required when you use platform features. All platform APIs need to be called upon successful initialization. Otherwise it will return initialization failure in the following listener code.
+```
+   QiyuMessageListener.AddListener(MessageCode.QiyuSdkInit, ret => 
+    { 
+        QiyuPlugin.MessageResult<QiyuPlugin.SDKInit> msg = ret[0] as QiyuPlugin.MessageResult<QiyuPlugin.SDKInit>; 
+        if (！msg.IsSuccess()) 
+        { 
+            ///Called when initialization failure.
+        }  
+    });
+```
+## 6.2 Account Linking
+Get the account status and information of the Qiyu user in the application.
+API：
+```
+/// <summary> 
+/// Get whether the Qiyu user account is logged in
+/// </summary 
+public static bool IsQiyuAccountLogin() 
+{ 
+    return QVRSDKCorePlugins.QVR_IsAccountLogin() == (int)Bool.True; 
+}
+
+/// <summary> 
+/// Get info of Qiyu user account
+/// </summary> 
+/// <param name="callback">请求的回调函数</param> 
+public static void GetQiyuAccountInfo(RequestCallback callback) 
+{ 
+   QiyuSDKCorePlugins.QVR_GetQiyuAccountInfo(QiyuMessageManager.AddRequest(callback)); 
+}
+```
+Demo：
+```
+// Get Qiyu Account information 
+QiyuPlugin.GetQiyuAccountInfo( 
+RequestCallbackByJson<QiyuPlugin.MessageResult<QiyuPlugin.QiyuAccountInfo>>.Create((QiyuPlugin.MessageResult<QiyuPlugin.QiyuAccountInfo> msg) => 
+{ 
+    if (msg.IsSuccess()) 
+    { 
+        Debug.Log("GetQiyuAccountInfo= " +msg.data.icon +"  "+ msg.data.name +"  "+ msg.data.uid); 
+    } 
+}));
+```
+The account information will only be obtained when the login is successful. So before accessing the Qiyu account information, the developer should first check the login status. 
+```
+    if (QiyuPlugin.IsQiyuAccountLogin()) 
+    { 
+        QiyuPlugin.GetQiyuAccountInfo( 
+       RequestCallbackByJson<QiyuPlugin.MessageResult<QiyuPlugin.QiyuAccountInfo>>.Create((QVRPlugin.QVRMessageResult<QVRPlugin.QiyuAccountInfo> msg) => 
+       { 
+           if (msg.IsSuccess()) 
+           { 
+               uid.text = msg.data.uid; 
+               name.text = msg.data.name; 
+               pic.text = msg.data.icon; 
+           } 
+       })); 
+    } 
+    else { 
+        //Go to log in
+        QiyuPlugin.LaunchHome("show", "login"); 
+    }
+```
+## 6.3 Deep Linking
+### 6.3.1 Case 1
+When you have high-quality content to recommend in the device, please upload the recommended pictures and deep linking parameters on Developer Platform. 
+1. Please Login Developer Platform, and submit the Key in Application Management - Media Information.
+- The key is a String format that represents the event you will open. It is defined by you and must be filled in.Make sure that the parameters you upload are acceptable for your application.
+- If some additional conditions need to be added to the deep linking, you can customize the value without filling it in the Qiyu Developer Platform. For example, when opening [Search Page] and searching for [Qiyu Developer Platform], you can define Key = Search, Value = Qiyu Developer Platform. 
+2. After passing the review, the picture content you recommend will be configured in Qiyu Device.
+- If the user has already installed the app, click on the recommended content to launch the app directly and jump to the link page.
+- If the user does not have the app installed, it will jump to the details page of the app in Qiyu store and guide the user to install the app.
+### 6.3.2 Case 2
+When you have two separate applications, for example, a single-player game and a multi-player game. If these two apps have deep linking, users can join the multiplayer app from the single-player app.
+Deep linking requires integration between the requesting application and the target application.The following sections describe the implementation required for both applications.
+API：
+```
+/// <summary> 
+/// Open another App
+/// </summary> 
+/// <param name="app_id">app_id</param> 
+/// <param name="key">Deep linking Key</param> 
+/// <param name="value">deep linking value</param>
+    public static void LaunchOtherApp(string app_id, string key, string value) 
+    { 
+            QiyuSDKCorePlugins.QVR_LaunchOtherApp(app_id, key, value); 
+    }
+
+/// <summary> 
+/// Get deep linking info 
+/// </summary> 
+/// <param name="callback">callback</param> 
+public static void GetDeepLink(RequestCallback callback) 
+{ 
+        QiyuSDKCorePlugins.QVR_GetDeepLink(QiyuMessageManager.AddRequest(callback)); 
+}
+```
+Demo：
+- open B app in A app, call LaunchOtherApp with deep linking parameter.
+- After Initialization in B app, call GetDeepLink to get deep linking parameter.
+```
+QiyuPlugin.LaunchOtherApp("70519169", "show", "1"); 
+
+QiyuPlugin.GetDeepLink( 
+    RequestCallbackByJson<QiyuPlugin.QiyuMessageResult<QiyuPlugin.DeepLinkParam>>.Create((QiyuPlugin.MessageResult<QiyuPlugin.DeepLinkParam> ret) => 
+{ 
+
+}));
+```
+## 6.4 DLC
+We offer free DLC upload and download services to help developers reduce APK package size and users' download and update costs. 
+- Upload DLC
+When your Apk is too large and the download cost for users is too high, for example, some pictures, videos and so on need to be associated with the application, Qiyu provide you with simpler DLC resource files uploading (DLC files must be compressed files, uploaded up to 5 files. Each file is up to 3.5G), and you can define which scene need download DLC files to reduce the APK size.
+At the same time, the DLC is associated with the Apk version, so the DLC under the Apk version can be updated at any time without updating the Apk. It's very helpful to reduce the user's download and update cost.
+- Query DLC
+1. After uploaded DLC，you can call GetAppUpdateInfo query DLC info.
+API：
+```
+/// <summary> 
+/// Query DLC info
+/// </summary> 
+/// <param name="app_id">AppID</param> 
+/// <param name="curVersion">current app version</param> 
+/// <param name="callback">callback</param> 
+public static void GetAppUpdateInfo(string app_id, string curVersion, RequestCallback callback) 
+{ 
+        QiyuSDKCorePlugins.QVR_GetAppUpdateInfo(QiyuMessageManager.AddRequest(callback), app_id, curVersion); 
+}
+```
+Demo：
+```
+QiyuPlugin.GetAppUpdateInfo( 
+    "70519169", 
+    "1", 
+   RequestCallbackByJson<QiyuPlugin.MessageResult <QiyuPlugin.AppUpdateInfo>>.Create((QiyuPlugin.MessageResult<QiyuPlugin.AppUpdateInfo> msg1) => 
+   { 
+       if (msg1.IsSuccess()) 
+       { 
+      
+       }  
+   }));
+```
+2. After query DLC info，you can download the DLC resource.
+# 7. FAQs
+## 7.1 XR Rig
+1. If you have multiple scenes with XR Rig in each scene, the Position and Rotation will be automatically reset when you change to a new scene, and the TrackingOriginMode will be recalcated.
+2. If you want to keep a single XRRig in the app, you can make a startup scene with XRRig, and keep XRRig from destroyed via GameObject.DontDestroyOnLoad. Don’t place the XRRig in other scenes. This ensures that the Position and Rotation will not be reset and the TrackingOriginMode will not be recalculated when the scene is changed.
+3. If you keep a single XR Rig, please make sure that the XR Interaction Manager and QiyuManager are not destroyed at the same time.
+4. If the app keep a single XR Rig and there is no raycast interaction when switch to another scene, event Camera should be set on the Canvas through coding. In addition, XRRayInterActor need reinitialization(possibly it's Unity Issue). Hide and show XRRay is useful. A sample script attached to UI Canvas is as follow:
+```
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.XR.Interaction.Toolkit;
+
+public class QiyuCanvasController : MonoBehaviour
+{
+    Canvas canvas;
+    private void Awake()
+    {
+        canvas = GetComponent<Canvas>();
+        canvas.renderMode = RenderMode.WorldSpace;
+        canvas.worldCamera = Camera.main;
+    }
+    // Start is called before the first frame update
+    IEnumerator Start()
+    {
+        XRRayInteractor[] xRRayInteractor = FindObjectsOfType<XRRayInteractor>();
+        foreach (XRRayInteractor xrRay in xRRayInteractor)
+        {
+            xrRay.gameObject.SetActive(false);
+            yield return new  WaitForEndOfFrame();
+            xrRay.gameObject.SetActive(true);
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+```
+## 7.2 Old Version Porting
+When porting to UnityXR SDK v1.0.0, you must delete all the files of the old SDK (delete the QYVRSDK folder), and then import the new XR plug-in in PackageManager.
+## 7.3 Multilingual AppName Configuration
+If you need to display different App names in different system languages, you need to import the Android multilingual configuration file when build and configure different app_name fields in each language string.xml. Samples of multilingual packages can be downloaded here:
