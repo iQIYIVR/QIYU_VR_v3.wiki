@@ -7,7 +7,7 @@ This document introduces how to use Qiyu Unity XR SDK to create VR applications 
 - The QIYU Controller is 6-DOF controller, realizing intuitive and natural hand simulation.
 - Advanced Rendering Features such as Singlepass, Foveated Rendering, Vulkan increase performance.
 - High-quality 3D audio, providing plug-ins for digital audio workstations.
-- DLC upload and download service free of charge, to minimize APK sizes for developers
+- DLC upload and download service free of charge, to minimize APK sizes for developers.
 ## 1.3 System Requirements
 | Supported Software|                                      | 
 | :--------------   | :----------------------------------- | 
@@ -28,6 +28,22 @@ The SDK is provided in the zip, and the developer can see the following director
 
 # 2. Qiyu 3 VR Headset
 Qiyu 3 is our second independent all-in-one 6-DOF VR headset, which can be used with two 6-DOF controllers named Qiyu Controller. Device Specs are as below:
+|Display             |2160 x 2160 x 2 pixels, 90 FPS.                     |
+| :--------------    | :--------------------------------------------------| 
+|SoC                 |Qualcomm XR2                                        |
+|RAM                 |6GB                                                 |
+|Storage             |64GB/128GB                                          |
+|WiFi                |6                                                   |
+|Bluetooth           |5.1                                                 |
+|Mic                 |x2                                                  |
+|Speaker             |x2                                                  |
+|Camera              |Fish-Eye-Camera For All Tracking x 4                |
+|Battery             |5500mAh                                             |
+|Interface           |USB Type-C, 3.5mm Headset Jack.                     |
+|Tracking            |Inside-Out, 6 DOF.                                  |
+|                     |Field Of Tracking: Horizental=140°, Vertical= 140°.|
+|Input               |6DOF Controller x 2.                                |
+|FOV                 |95°                                                 |
 
 # 3. Getting Started
 Learn how to import SDK Package and do basic testing for your environment.
@@ -76,6 +92,16 @@ Fig 3.7 Enable Qiyu
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.8Menu%20Functions.png)
 
 Fig 3.8 Menu Functions
+
+|Configuration            |Recommended Value               |
+| :--------------         | :------------------------------| 
+|GraphicsAPIs             |OpenGLES3                       |
+|ApiCompatibilityLevel    |.NET 4.x                        |
+|minSdkVersion            |AndroidApiLevel26               |
+|Scripting Backend        |IL2CPP                          |
+|Target Architectures     |ARM64                           |
+|Default Orientation      |LandscapeLeft                   |
+|vSyncCount               |Every V Blank                   |
 
 
  Table 3.1 Recommended Configuration
