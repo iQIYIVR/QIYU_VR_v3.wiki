@@ -50,44 +50,51 @@ Learn how to import SDK Package and do basic testing for your environment.
 Prerequisites
 - We assume that you have an understanding of what virtual reality is and the terms it uses. If not, check the Unity glossary.
 - Before using the QIYU VR SDK, we highly recommend that you to read Unity’s XR document, then correctly install the Unity Editor and ADB debugging tools.
-### Step 1: Open Unity Editor, and create a new 3D project
+### Step 1: 
+Open Unity Editor, and create a new 3D project
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.1Create%20a%20project.png)
 
 Fig 3.1 Create a project
-### Step 2: Modify the platform to the Android platform
+### Step 2: 
+Modify the platform to the Android platform
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.2Switch%20Platform.png)
 
 Fig 3.2  Switch Platform
-### Step 3: Import SDK
-Menu -> Window -> PackageManager, Click Add -> Add package from disk,Select package.json, and import SDK.
+### Step 3: 
+Import SDK: Menu -> Window -> PackageManager, Click Add -> Add package from disk,Select package.json, and import SDK.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.3.1Import%20SDK-1.png)
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.3.2Import%20SDK-2.png)
 
 Fig 3.3 Import SDK
-### Step 4: Click "Yes" after import SDK, and Enable "Unity new input System". Then, Unity Editor will restart. Please just wait a moment. 
+### Step 4: 
+Click "Yes" after import SDK, and Enable "Unity new input System". Then, Unity Editor will restart. Please just wait a moment. 
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.4Enable%20Unity%20new%20input%20System.png)
 
 Fig 3.4 Enable Unity new input System
-### Step 5：After Import, "Qiyu XR Plugin" will be displayed in packageManager. If necessary, click "Import Into Project" to import our Sample Project.
+### Step 5：
+After Import, "Qiyu XR Plugin" will be displayed in packageManager. If necessary, click "Import Into Project" to import our Sample Project.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.5Import%20Samples.png)
 
 Fig 3.5 Import Samples
-### Step 6：Create a new scene, and create a XRRig gameobject. Please refer to the 4.1UnityXR.
+### Step 6：
+Create a new scene, and create a XRRig gameobject. Please refer to the 4.1UnityXR.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.6Create%20XR%20Rig.png)
 
 Fig 3.6 Create XR Rig
-### Step 7：Enable "Qiyu" in ProjectSettings—>XRPlug-in Management is required.
+### Step 7：
+Enable "Qiyu" in ProjectSettings—>XRPlug-in Management is required.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.7Enable%20Qiyu.png)
 
 Fig 3.7 Enable Qiyu
-### Step 8：Click "Menu/Qiyu/Modify Player Settings", and it can be set to the recommended configuration automatically.
+### Step 8：
+Click "Menu/Qiyu/Modify Player Settings", and it can be set to the recommended configuration automatically.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.8Menu%20Functions.png)
 
@@ -105,12 +112,14 @@ Fig 3.8 Menu Functions
 
 
  Table 3.1 Recommended Configuration
-### Step 9：If you need a custom AndroidManifast.xml file, click "Qiyu->Tools->Create AndroidManifast" to create a default xml file and modifies it.When not needed, you can click the Delete button to Delete the file.
+### Step 9：
+If you need a custom AndroidManifast.xml file, click "Qiyu->Tools->Create AndroidManifast" to create a default xml file and modifies it.When not needed, you can click the Delete button to Delete the file.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.9%20Create%20AndroidManifast.png)
 
 Fig 3.9 Create AndroidManifast
-### Step 10：Build and Run on Qiyu 3 Device.
+### Step 10：
+Build and Run on Qiyu 3 Device.
 # 4. Function Introduction
 ## 4.1 UnityXR
 Based on UnityXR Plug-in Framework (https://docs.unity3d.com/Manual/XR.html)，
