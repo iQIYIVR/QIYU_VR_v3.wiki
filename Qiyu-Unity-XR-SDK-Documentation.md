@@ -9,10 +9,14 @@ This document introduces how to use Qiyu Unity XR SDK to create VR applications 
 - High-quality 3D audio, providing plug-ins for digital audio workstations.
 - DLC upload and download service free of charge, to minimize APK sizes for developers
 ## 1.3 System Requirements
-
+| Asset name      | Must pass | 
+| :-------------- | :-------- | 
+| icon            | yes       | 
+| App Cover       | yes       | 
 ## 1.4 SDK Package directory description
 The SDK is provided in the zip, and the developer can see the following directories after importing:
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/1.1SDK%20Package%20directory.png)
 - Assets folder: Models, Materials, Shaders of SDK
 - Editor folder: Editor Tools of SDK
 - Rumtime folder: Scripts of SDK
@@ -28,27 +32,28 @@ Prerequisites
 - We assume that you have an understanding of what virtual reality is and the terms it uses. If not, check the Unity glossary.
 - Before using the QIYU VR SDK, we highly recommend that you to read Unity’s XR document, then correctly install the Unity Editor and ADB debugging tools.
 ### Step 1: Open Unity Editor, and create a new 3D project
-
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.1Create%20a%20project.png)
 Fig 3.1 Create a project
 ### Step 2: Modify the platform to the Android platform
-
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.2Switch%20Platform.png)
 Fig 3.2  Switch Platform
 ### Step 3: Import SDK
 Menu -> Window -> PackageManager, Click Add -> Add package from disk,Select package.json, and import SDK.
 
-
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.3.1Import%20SDK-1.png)
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.3.2Import%20SDK-2.png)
 Fig 3.3 Import SDK
 ### Step 4: Click "Yes" after import SDK, and Enable "Unity new input System". Then, Unity Editor will restart. Please just wait a moment. 
-
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.4Enable%20Unity%20new%20input%20System.png)
 Fig 3.4 Enable Unity new input System
 ### Step 5：After Import, "Qiyu XR Plugin" will be displayed in packageManager. If necessary, click "Import Into Project" to import our Sample Project.
-
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.5Import%20Samples.png)
 Fig 3.5 Import Samples
 ### Step 6：Create a new scene, and create a XRRig gameobject. Please refer to the 4.1UnityXR.
-
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.6Create%20XR%20Rig.png)
 Fig 3.6 Create XR Rig
 ### Step 7：Enable "Qiyu" in ProjectSettings—>XRPlug-in Management is required.
-
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.7Enable%20Qiyu.png)
 Fig 3.7 Enable Qiyu
 ### Step 8：Click "Menu/Qiyu/Modify Player Settings", and it can be set to the recommended configuration automatically.
 
