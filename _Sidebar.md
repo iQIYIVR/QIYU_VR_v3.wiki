@@ -2,6 +2,10 @@
 * [Overview & Release Note](https://github.com/iQIYIVR/QIYU_VR_v3/wiki)
 * [How to Use QIYU 3](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/How-to-Use-QIYU-3)
 
+# UnityXR 
+* [Qiyu Unity XR SDK Documentation](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation)
+
+
 # Unity
 * [Getting Started & FAQ](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Getting-Started-with-Unity)
 * [Controller](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/QVR_Input-(Unity))
