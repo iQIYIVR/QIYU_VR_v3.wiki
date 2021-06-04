@@ -2,7 +2,7 @@
 * [Overview & Release Note](https://github.com/iQIYIVR/QIYU_VR_v3/wiki)
 * [How to Use QIYU 3](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/How-to-Use-QIYU-3)
 
-# UnityXR
+# UnityXR(coming soon)
 * [Unity XR SDK](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation#1-unity-xr-sdk)
 * [Qiyu 3 VR Headset](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation#2-qiyu-3-vr-headset)
 * [Getting Started](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation#3-getting-started)
@@ -21,7 +21,7 @@
 * [Downloads](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Asset-Downloads)
 
 # Unreal Engine
-Comming Soon.
+Coming Soon.
 
 # Platform Solution
 
