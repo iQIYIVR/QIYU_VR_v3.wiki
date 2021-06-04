@@ -15,7 +15,8 @@ This document introduces how to use Qiyu Unity XR SDK to create VR applications 
 | Android SDK       | API Level 26 (Android 8.0) and above | 
 | JDK               | 1.8.0 and above                      | 
 | Supported Devices |                                      | 
-| QIYU-3            |                                      | 
+| QIYU-3            | **QIYU OS Version 1.6.1 and above**  | 
+
 ## 1.4 SDK Package directory description
 The SDK is provided in the zip, and the developer can see the following directories after importing:
 
