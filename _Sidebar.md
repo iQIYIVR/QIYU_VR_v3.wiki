@@ -10,7 +10,7 @@
 * [Reference](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation#5-reference)
 * [Platform Solution](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation#6-platform-solution)
 * [FAQs](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation#7-faqs)
-* [Downloads](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Asset-Downloads)
+* [Downloads](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/SDK-package-Download)
 
 # Unity
 * [Getting Started & FAQ](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Getting-Started-with-Unity)
