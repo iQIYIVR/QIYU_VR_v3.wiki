@@ -32,7 +32,7 @@ Qiyu 3 is our second independent all-in-one 6-DOF VR headset, which can be used 
 |Display             |2160 x 2160 x 2 pixels, 90 FPS.                     |
 | :--------------    | :--------------------------------------------------| 
 |SoC                 |Qualcomm XR2                                        |
-|RAM                 |6GB                                                 |
+|RAM                 |8GB                                                 |
 |Storage             |64GB/128GB                                          |
 |WiFi                |6                                                   |
 |Bluetooth           |5.1                                                 |
@@ -140,8 +140,11 @@ This guide introduces the Unity XR Rig Prefab and its features.
 Fig 4.1 XR Rig Inspector 
 ### 4.2.1 Tracking Origin Mode
 Sets the tracking origin type.
+
 Device: tracks the position and orientation relative to the device’s position.
+
 Floor: tracks the position and orientation relative to the floor, based on the user’s standing height as specified in Device.
+
 Note: For use of XR Rig in multi-scenes app, refer to 7.1 XRRig Notes
 ## 4.3 QiyuManager
 This guide introduces some common features that Qiyu provides for developers. 
@@ -157,7 +160,7 @@ Fig 4.3 QiyuManager Inspector
 ### 4.3.1 Foveation Level
 Refer to 4.6.1 Foveation Rendering for more details.
 ### 4.3.2 Eye Resolution Scale Factor
-A value of 1.0(recommended) will use the default eye texture resolution specified by the XR device. Values less than 1.0 will use lower resolution eye textures, which may improve performance at the expense of a less sharp image. Values greater than 1.0 will use higher resolution eye textures, resulting in a potentially sharper image at a cost to performance and increased memory usage. Please not exceed 1.5.
+A value of 1.0(recommended) will use the default eye texture resolution specified by the XR device. Values less than 1.0 will use lower resolution eye textures, which may improve performance at the expense of a less sharp image. Values greater than 1.0 will use higher resolution eye textures, resulting in a potentially sharper image at a cost to performance and increased memory usage. Please not exceed 1.0.
 ### 4.3.3 Switch to 3Dof Mode
 - HMD 3Dof：Select "MainCamera" under XRRig, and set "Rotation Only" in "Tracking Type".
 
@@ -559,5 +562,7 @@ public class QiyuCanvasController : MonoBehaviour
 ```
 ## 7.2 Old Version Porting
 When porting to UnityXR SDK v1.0.0, you must delete all the files of the old SDK (delete the QYVRSDK folder), and then import the new XR plug-in in PackageManager.
+The APIs are unified in UnityXR Framework. Unity Editor may report error when the v1.0.0 package is imported, you should replace the corresponding APIs according to the documentation.
+
 ## 7.3 Multilingual AppName Configuration
 If you need to display different App names in different system languages, you need to import the Android multilingual configuration file when build and configure different app_name fields in each language string.xml. Samples of multilingual packages can be downloaded here:
