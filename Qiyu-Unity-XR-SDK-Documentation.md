@@ -283,60 +283,82 @@ If you need to add additional content (such as permissions) to the Manifest file
 ## 5.1 Foveation Rendering
 - Set Foveation Level
 
-```Utils.SetFoveationLevel((int)FoveationLevel.High);```
+```C#
+Utils.SetFoveationLevel((int)FoveationLevel.High);
+```
 
 - Set Foveation Parameters 
 
-```Utils.SetFoveationParamets(30,30,30,30);```
+```C#
+Utils.SetFoveationParamets(30,30,30,30);
+```
 
 ## 5.2 Boundary APIs
 ### 5.2.1 UnityXR
 UnityXR provides the following APIs:
 - Gets the list of 3D position values that represents the SDK-set boundary.
 
-```UnityEngine.XR.InputDevices.GetDeviceAtXRNode(UnityEngine.XR.XRNode.Head).subsystem.TryGetBoundaryPoints(List<Vector3> boundaryPoints)```
+```C#
+UnityEngine.XR.InputDevices.GetDeviceAtXRNode(UnityEngine.XR.XRNode.Head).subsystem.TryGetBoundaryPoints(List<Vector3> boundaryPoints)
+```
 
 - An event that takes the delegate instance that the XRInputSubsystem calls when it changes its tracking boundary.
 
-```UnityEngine.XR.InputDevices.GetDeviceAtXRNode(UnityEngine.XR.XRNode.Head).subsystem.boundaryChanged```
+```C#
+UnityEngine.XR.InputDevices.GetDeviceAtXRNode(UnityEngine.XR.XRNode.Head).subsystem.boundaryChanged
+```
 
 ### 5.2.2 Qiyu
 QiyuBoundary class provide more boundary APIs for developers to use.
 - Get whether the boundary is a custom type
 
-```public bool GetConfigured()```
+```C#
+public bool GetConfigured()
+```
 
 - Return testing results of nodes relative to the boundary
 
-```public BoundaryTestResult TestNode(Node node)```
+```C#
+public BoundaryTestResult TestNode(Node node)
+```
 
 - Return testing results of arbitrary points relative to the boundary
 
-```public QiyuBoundary.BoundaryTestResult TestPoint(Vector3 point)```
+```C#
+public QiyuBoundary.BoundaryTestResult TestPoint(Vector3 point)
+```
 
 - Gets an array of 3D position values of boundary
 
-```public Vector3[] GetGeometry()```
+```C#
+public Vector3[] GetGeometry()
+```
 
 - Get the dimensions of boundary
 
-```public Vector3 GetDimensions()```
+```C#
+public Vector3 GetDimensions()
+```
 
 - Get whether the boundary is visible or not
 
-```public bool GetVisible()```
+```C#
+public bool GetVisible()
+```
 
 - Set weather the boundary is always visible
  (Note: User configuration of boundary in system settings will overwrite this interface’s action)
 
-```public void SetVisible(bool value)```
+```C#
+public void SetVisible(bool value)
+```
 
 # 6. Platform Solution
 6.1 Initialization
 Initialization is required when you use platform features.
 
 API：
-```
+```C#
 /// <summary> 
 /// Init SDK 
 /// </summary> 
@@ -355,7 +377,7 @@ Generated automatically after the business department assigns you the developer 
 - app_id
 Generated automatically after you create a app. The system will generate an unique app_id for each application. 
 Demo：
-```
+```C#
       //First, you need to monitor the SDK initialization result 
         QiyuMessageListener.AddListener(QiyuMessageCode.QiyuSdkInit, ret => 
         { 
@@ -374,7 +396,7 @@ Demo：
             "bc85d655c3416d5abdd98d4f7184fa22");
 ```
 You should initialize SDK firstly to verify identity which is required when you use platform features. All platform APIs need to be called upon successful initialization. Otherwise it will return initialization failure in the following listener code.
-```
+```C#
    QiyuMessageListener.AddListener(MessageCode.QiyuSdkInit, ret => 
     { 
         QiyuPlugin.MessageResult<QiyuPlugin.SDKInit> msg = ret[0] as QiyuPlugin.MessageResult<QiyuPlugin.SDKInit>; 
@@ -388,7 +410,7 @@ You should initialize SDK firstly to verify identity which is required when you 
 Get the account status and information of the Qiyu user in the application.
 
 API：
-```
+```C#
 /// <summary> 
 /// Get whether the Qiyu user account is logged in
 /// </summary 
@@ -407,7 +429,7 @@ public static void GetQiyuAccountInfo(RequestCallback callback)
 }
 ```
 Demo：
-```
+```C#
 // Get Qiyu Account information 
 QiyuPlugin.GetQiyuAccountInfo( 
 RequestCallbackByJson<QiyuPlugin.MessageResult<QiyuPlugin.QiyuAccountInfo>>.Create((QiyuPlugin.MessageResult<QiyuPlugin.QiyuAccountInfo> msg) => 
@@ -419,7 +441,7 @@ RequestCallbackByJson<QiyuPlugin.MessageResult<QiyuPlugin.QiyuAccountInfo>>.Crea
 }));
 ```
 The account information will only be obtained when the login is successful. So before accessing the Qiyu account information, the developer should first check the login status. 
-```
+```C#
     if (QiyuPlugin.IsQiyuAccountLogin()) 
     { 
         QiyuPlugin.GetQiyuAccountInfo( 
@@ -452,7 +474,7 @@ When you have two separate applications, for example, a single-player game and a
 Deep linking requires integration between the requesting application and the target application.The following sections describe the implementation required for both applications.
 
 API：
-```
+```C#
 /// <summary> 
 /// Open another App
 /// </summary> 
@@ -476,7 +498,7 @@ public static void GetDeepLink(RequestCallback callback)
 Demo：
 - open B app in A app, call LaunchOtherApp with deep linking parameter.
 - After Initialization in B app, call GetDeepLink to get deep linking parameter.
-```
+```C#
 QiyuPlugin.LaunchOtherApp("70519169", "show", "1"); 
 
 QiyuPlugin.GetDeepLink( 
@@ -494,7 +516,7 @@ At the same time, the DLC is associated with the Apk version, so the DLC under t
 1. After uploaded DLC，you can call GetAppUpdateInfo query DLC info.
 
 API：
-```
+```C#
 /// <summary> 
 /// Query DLC info
 /// </summary> 
@@ -507,7 +529,7 @@ public static void GetAppUpdateInfo(string app_id, string curVersion, RequestCal
 }
 ```
 Demo：
-```
+```C#
 QiyuPlugin.GetAppUpdateInfo( 
     "70519169", 
     "1", 
@@ -526,7 +548,7 @@ QiyuPlugin.GetAppUpdateInfo(
 2. If you want to keep a single XRRig in the app, you can make a startup scene with XRRig, and keep XRRig from destroyed via GameObject.DontDestroyOnLoad. Don’t place the XRRig in other scenes. This ensures that the Position and Rotation will not be reset and the TrackingOriginMode will not be recalculated when the scene is changed.
 3. If you keep a single XR Rig, please make sure that the XR Interaction Manager and QiyuManager are not destroyed at the same time.
 4. If the app keep a single XR Rig and there is no raycast interaction when switch to another scene, event Camera should be set on the Canvas through coding. In addition, XRRayInterActor need reinitialization(possibly it's Unity Issue). Hide and show XRRay is useful. A sample script attached to UI Canvas is as follow:
-```
+```C#
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
