@@ -561,8 +561,11 @@ public class QiyuCanvasController : MonoBehaviour
 }
 ```
 ## 7.2 Old Version Porting
-When porting to UnityXR SDK v1.0.0, you must delete all the files of the old SDK (delete the QYVRSDK folder), and then import the new XR plug-in in PackageManager.
-The APIs are unified in UnityXR Framework. Unity Editor may report error when the v1.0.0 package is imported, you should replace the corresponding APIs according to the documentation.
+1. When porting to UnityXR SDK v1.0.0, you must delete all the files of the old SDK (delete the QYVRSDK folder, QYVR Sample folder), and then import the new XR plug-in in PackageManager.
+
+1. The APIs are unified in UnityXR Framework. Unity Editor Console may report error when the v1.0.0 package is imported, you should replace the corresponding APIs according to the documentation.
+
+1. The scripts and components hanging on the original "QVR Camera" prefab and its children should be moved to the "XR Rig" prefab as needed.
 
 ## 7.3 Multilingual AppName Configuration
 If you need to display different App names in different system languages, you need to import the Android multilingual configuration file when build and configure different app_name fields in each language string.xml. Samples of multilingual packages can be downloaded here:
