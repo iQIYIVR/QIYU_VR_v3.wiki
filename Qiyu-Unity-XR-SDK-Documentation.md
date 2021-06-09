@@ -461,15 +461,6 @@ The account information will only be obtained when the login is successful. So b
     }
 ```
 ## 6.3 Deep Linking
-### 6.3.1 Case 1
-When you have high-quality content to recommend in the device, please upload the recommended pictures and deep linking parameters on Developer Platform. 
-1. Please Login Developer Platform, and submit the Key in Application Management - Media Information.
-- The key is a String format that represents the event you will open. It is defined by you and must be filled in.Make sure that the parameters you upload are acceptable for your application.
-- If some additional conditions need to be added to the deep linking, you can customize the value without filling it in the Qiyu Developer Platform. For example, when opening [Search Page] and searching for [Qiyu Developer Platform], you can define Key = Search, Value = Qiyu Developer Platform. 
-2. After passing the review, the picture content you recommend will be configured in Qiyu Device.
-- If the user has already installed the app, click on the recommended content to launch the app directly and jump to the link page.
-- If the user does not have the app installed, it will jump to the details page of the app in Qiyu store and guide the user to install the app.
-### 6.3.2 Case 2
 When you have two separate applications, for example, a single-player game and a multi-player game. If these two apps have deep linking, users can join the multiplayer app from the single-player app.
 Deep linking requires integration between the requesting application and the target application.The following sections describe the implementation required for both applications.
 
