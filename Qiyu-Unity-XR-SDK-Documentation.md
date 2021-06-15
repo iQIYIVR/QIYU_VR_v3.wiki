@@ -375,7 +375,10 @@ Parameter:
 - developer_id, app_secret, sign_key
 Generated automatically after the business department assigns you the developer account. Click the developer name to check the infomation after login developer platform.
 - app_id
-Generated automatically after you create a app. The system will generate an unique app_id for each application. 
+Generated automatically after you create a app. The system will generate an unique app_id for each application.
+
+Tips: InitQiyuSDK API must be called in the Start() function or later. Called in the Awake() may cause crash.
+
 Demo：
 ```C#
       //First, you need to monitor the SDK initialization result 
