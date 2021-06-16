@@ -585,4 +585,5 @@ public class QiyuCanvasController : MonoBehaviour
 
 ## 7.3 Multilingual AppName Configuration
 If you need to display different App names in different system languages, you need to import the Android multilingual configuration file when build and configure different app_name fields in each language string.xml. Samples of multilingual packages can be downloaded here:
+
 [Multi Language Configuration](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/Downloads/Multi%20Language%20Configuration.unitypackage)
