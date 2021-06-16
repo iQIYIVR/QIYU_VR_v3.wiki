@@ -20,6 +20,7 @@
 ## 1.4 Unity Package 目录说明
 SDK通过zip包格式提供，开发者导入后可看到如下目录：
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/1.1SDK%20Package%20directory.png)
 - Assets目录：SDK的模型，材质，shader等资源
 - Editor目录：SDK用编辑器工具
 - Rumtime目录：SDK相关运行时脚本
@@ -49,6 +50,7 @@ SDK通过zip包格式提供，开发者导入后可看到如下目录：
 ### 步骤1：
 打开Unity Editor，新建工程
 
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.1Create%20a%20project.png)
 图3.1 创建工程
 ### 步骤2：
 修改Platform为Android平台
