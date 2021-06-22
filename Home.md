@@ -3,11 +3,14 @@ Welcome to QIYU-3 Developer SDK.
 # Release Note
 
 ### Qiyu Unity XR SDK v1.0.0
+
+<table><td bgcolor=yellow>
+[IMPORTANT NOTICE]: The following SDK should only be paired with Devkits released from June 2021 onwards(QIYU OS v1.6.1 and above). June 2021 DevKits contains hardware upgrades and revisions standard on consumer headsets. For DevKit requests, please send an e-mail to iqvr@iq.com.
+</td></table>
+
 The new UnityXR SDK is based on the Unity XR Plug-in Framework, which is more universal and standard now, reducing the cost of cross-platform porting and providing more performance related features (such as SinglePass).
  
 Moving forward, UnityXR is the focus of Qiyu VR Unity SDK product plan and development. More new features will be provided in UnityXR SDK in future. With this new SDK, you can get better experience and support. So, we strongly recommend you upgrade to the new SDK version.
-
-**[NOTE]** Unity XR SDK v1.0.0 requires QIYU OS v1.6.1 and above. Please contact us (iqvr@iq.com) if you need a new kit.
 
 * **Key Features:**
 1. Support Qiyu 3 device
