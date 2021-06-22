@@ -3,6 +3,12 @@ Welcome to QIYU-3 Developer SDK.
 # Release Note
 
 ### Qiyu Unity XR SDK v1.0.0
+The new UnityXR SDK is based on the Unity XR Plug-in Framework, which is more universal and standard now, reducing the cost of cross-platform porting and providing more performance related features (such as SinglePass).
+ 
+Moving forward, UnityXR is the focus of Qiyu VR Unity SDK product plan and development. More new features will be provided in UnityXR SDK in future. With this new SDK, you can get better experience and support. So, we strongly recommend you upgrade to the new SDK version.
+
+**[NOTE]** Unity XR SDK v1.0.0 requires QIYU OS v1.6.1 and above. Please contact us (iqvr@iq.com) if you need a new kit.
+
 * **Key Features:**
 1. Support Qiyu 3 device
 1. Support Unity XR plug-in framework
@@ -18,8 +24,6 @@ Welcome to QIYU-3 Developer SDK.
 * **Known Issues:**
 1. The Vulkan API is currently an experimental feature that may cause performance decline in  some cases.
 1. The Vulkan API does NOT support Multiview and Foveation Rendering right now.
-
-**[NOTE]** Unity XR SDK v1.0.0 requires QIYU OS v1.6.1 and above. Please contact us (iqvr@iq.com) if you need a new kit.
 
 ### Alpha-v0.4-20210517
 
