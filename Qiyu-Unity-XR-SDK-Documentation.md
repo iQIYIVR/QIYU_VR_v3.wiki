@@ -425,7 +425,7 @@ public static bool IsQiyuAccountLogin()
 /// <summary> 
 /// Get info of Qiyu user account
 /// </summary> 
-/// <param name="callback">请求的回调函数</param> 
+/// <param name="callback">callback</param> 
 public static void GetQiyuAccountInfo(RequestCallback callback) 
 { 
    QiyuSDKCorePlugins.QVR_GetQiyuAccountInfo(QiyuMessageManager.AddRequest(callback)); 
