@@ -88,18 +88,25 @@ Create a new scene, and create a XRRig gameobject. Please refer to the 4.1UnityX
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.6Create%20XR%20Rig.png)
 
 Fig 3.6 Create XR Rig
+
 ### Step 7：
+Drag the QiyuManager prefab into the scene, which located in Packages/Qiyu XR Plugin/Assets directory.Please refer to the 4.3 QiyuManager.
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.7%20Drag%20QiyuManager.prefab%20into%20the%20scene.png)
+
+Fig 3.7 Drag "QiyuManager.prefab" into the scene
+### Step 8：
 Enable "Qiyu" in ProjectSettings—>XRPlug-in Management is required.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.7Enable%20Qiyu.png)
 
-Fig 3.7 Enable Qiyu
-### Step 8：
+Fig 3.8 Enable Qiyu
+### Step 9：
 Click "Menu/Qiyu/Modify Player Settings", and it can be set to the recommended configuration automatically.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.8Menu%20Functions.png)
 
-Fig 3.8 Menu Functions
+Fig 3.9 Menu Functions
 
 |Configuration            |Recommended Value               |
 | :--------------         | :------------------------------| 
@@ -113,13 +120,13 @@ Fig 3.8 Menu Functions
 
 
  Table 3.1 Recommended Configuration
-### Step 9：
+### Step 10：
 If you need a custom AndroidManifast.xml file, click "Qiyu->Tools->Create AndroidManifast" to create a default xml file and modifies it.When not needed, you can click the Delete button to Delete the file.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.9%20Create%20AndroidManifast.png)
 
-Fig 3.9 Create AndroidManifast
-### Step 10：
+Fig 3.10 Create AndroidManifast
+### Step 11：
 Build and Run on Qiyu 3 Device.
 # 4. Function Introduction
 ## 4.1 UnityXR
@@ -163,12 +170,13 @@ Refer to 4.6.1 Foveation Rendering for more details.
 A value of 1.0(recommended) will use the default eye texture resolution specified by the XR device. Values less than 1.0 will use lower resolution eye textures, which may improve performance at the expense of a less sharp image. Values greater than 1.0 will use higher resolution eye textures, resulting in a potentially sharper image at a cost to performance and increased memory usage. Please not exceed 1.0.
 ### 4.3.3 Switch to 3Dof Mode
 - HMD 3Dof：Select "MainCamera" under XRRig, and set "Rotation Only" in "Tracking Type".
+- Controller 3Dof：Call the API Utils.SetTrackingPosition(false).
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.4.1Switch%20to%20HMD%203Dof%20Mode.png)
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.4.2Switch%20to%20HMD%203Dof%20Mode.png)
 
 Fig 4.4 Switch to HMD 3Dof Mode 
-- Controller 3Dof：Call the API Utils.SetTrackingPosition(false).
+
 ## 4.4 Input
 This guide introduces the input interaction capabilities supported by the SDK.
 ### 4.4.1 UnityXR Input
