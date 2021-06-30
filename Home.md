@@ -28,7 +28,7 @@ Moving forward, UnityXR is the focus of Qiyu VR Unity SDK product plan and devel
 1. The Vulkan API is currently an experimental feature that may cause performance decline in  some cases.
 1. The Vulkan API does NOT support Multiview and Foveation Rendering right now.
 
-### Alpha-v0.4-20210517
+### Alpha-v0.4-20210517(Deprecated)
 
 - Added ray for each controller
 - Added automatic generation of AndroidManifast.xml and apk automatic addition of version number and launcher attributes
