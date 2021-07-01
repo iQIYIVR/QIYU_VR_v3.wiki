@@ -1,6 +1,7 @@
 # Home
 * [Overview & Release Note](https://github.com/iQIYIVR/QIYU_VR_v3/wiki)
 * [How to Use QIYU 3](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/How-to-Use-QIYU-3)
+* [QIYU Application Review Guidelines](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/QIYU-Application-Review-Guidelines)
 
 # UnityXR SDK v1.0.0
 * [Unity XR SDK](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation#1-unity-xr-sdk)
