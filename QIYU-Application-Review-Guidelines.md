@@ -34,8 +34,6 @@ Updated Date: 1th July, 2021
 
 1. #### The app must use a refresh at least 72 Hz on QiYu 3.
 
-   The app must use a refresh at least 72 Hz on QiYu 3.
-
    ##### Additional Details
 
    For more information, see [QIYU 3 Developer SDK & Document](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation).
@@ -47,8 +45,6 @@ Updated Date: 1th July, 2021
    The application should not experience extended periods of framerate below the requested refresh rate of the display. Exceptions include when there’s a black screen or loading scenes.
 
 2. #### The app must run for 45 minutes with typical usage without entering thermal throttling Power Save mode.
-
-   The app must run for 45 minutes with typical usage without entering thermal throttling Power Save mode.
 
    ##### Steps to Test
 
