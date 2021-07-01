@@ -1,3 +1,5 @@
+Updated Date: 1th July, 2021
+
 ## Packaging Requirements
 
 1. #### The application must be compatible with VR devices.
