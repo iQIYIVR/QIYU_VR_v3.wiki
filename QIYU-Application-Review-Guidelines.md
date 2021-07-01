@@ -50,7 +50,7 @@
 
    ##### Steps to Test
 
-   1. Run the script. Please Click [here](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/Downloads/freq_temp.sh) to Download the script.
+   1. Run the script. Please Click [here](https://github.com/iQIYIVR/QIYU_VR_v3/raw/main/Downloads/freq_temp.rar) to Download the script.
 
       ```
       adb push freq_temp.sh /sdcard/
