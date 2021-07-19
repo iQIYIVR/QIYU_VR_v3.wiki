@@ -595,3 +595,12 @@ public class QiyuCanvasController : MonoBehaviour
 If you need to display different App names in different system languages, you need to import the Android multilingual configuration file when build and configure different app_name fields in each language string.xml. Samples of multilingual packages can be downloaded here:
 
 [Multi Language Configuration](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/Downloads/Multi%20Language%20Configuration.unitypackage)
+
+## 7.4 How to switch the system language in QIYU VR
+1. On the main interface，choose the “设置” button（the blue icon）
+
+1. Find the first menu “通用”
+
+1. The 6th column is setting language. Choose English
+
+![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/7.1%20How%20to%20set%20language.png)
