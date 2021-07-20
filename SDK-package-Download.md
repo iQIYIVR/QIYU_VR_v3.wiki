@@ -2,7 +2,7 @@
 
 > By downloading or using our SDK, you are agreeing to [**QIYU SDK License Agreement**](#QIYU-SDK-License-Agreement).
 
-* [Qiyu UnityXR SDK v1.0.0 package Download](https://github.com/iQIYIVR/QIYU_VR_v3/raw/main/Downloads/Qiyu%20Unity%20XR%20SDK%20v1.0.0.zip)
+* [Qiyu UnityXR SDK v1.0.2 package Download](https://github.com/iQIYIVR/QIYU_VR_v3/raw/main/Downloads/Qiyu%20Unity%20XR%20SDK%20v1.0.2.zip)
 
 ## Other Downloads
 
