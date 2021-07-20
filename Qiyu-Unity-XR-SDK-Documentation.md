@@ -90,7 +90,7 @@ Create a new scene, and create a XRRig gameobject. Please refer to the 4.1UnityX
 Fig 3.6 Create XR Rig
 
 ### Step 7：
-Drag the QiyuManager prefab into the scene, which located in Packages/Qiyu XR Plugin/Assets directory.Please refer to the 4.3 QiyuManager.
+(Required) Drag the QiyuManager prefab into the scene, which located in Packages/Qiyu XR Plugin/Assets directory.Please refer to the 4.3 QiyuManager.
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.7%20Drag%20QiyuManager.prefab%20into%20the%20scene.png)
 
@@ -604,3 +604,36 @@ If you need to display different App names in different system languages, you ne
 1. The 6th column is setting language. Choose English
 
 ![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/7.1%20How%20to%20set%20language.png)
+Fig 7.1 switch system language
+
+## 7.5 Newtonsoft JSON Conflict
+NewtonSoft in SDK v1.0.0. and NewtonSoft plugin is built-in PackageManager above Unity2020 are in conflict, which has been fixed in SDK1.0.2. If there is an error in the project as follows:
+
+![](https://raw.githubusercontent.com/iQIYIVR/QIYU_VR_v3/main/img/7.2Newtonsoft%20conflict.png)
+
+Fig 7.2 Newtonsoft conflict
+
+You can remove the JsonDotNet directory under the SDK directory, as shown below:
+
+![](https://raw.githubusercontent.com/iQIYIVR/QIYU_VR_v3/main/img/7.3Delete%20JsonDotNet%20directory.png)
+
+Fig 7.3 Delete JsonDotNet Folder
+
+# 8. Samples
+## 8.1 Import Samples
+
+![](https://raw.githubusercontent.com/iQIYIVR/QIYU_VR_v3/main/img/8.1ImportSamples.png)
+
+Fig 8.1 Import Samples
+
+## 8.2 Sample Scenes
+
+SDK Samples package provides sample scenes for developers for common VR-specific features such as XR ActionBased, XR DeviceBased, character controller, the acquisition of user account of Qiyu device, Deep linking ,VR input method keyboard, and so on.
+## 8.3 Sample Scripts
+- QiyuScreenFade.cs script
+
+Sometimes the screen may flash white due to a sudden change in the camera rendering during the on-off screen or scene switching.This script provides the FadeIn effect to solve this issue. Please hang the script on the Main Camera if needed.
+
+![](https://raw.githubusercontent.com/iQIYIVR/QIYU_VR_v3/main/img/8.2QiyuScreenFadeScript.png)
+
+Fig 8.2 ScreenFade.cs
