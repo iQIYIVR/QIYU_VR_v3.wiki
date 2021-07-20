@@ -11,6 +11,7 @@
 * [Reference](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation#5-reference)
 * [Platform Solution](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation#6-platform-solution)
 * [FAQs](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation#7-faqs)
+* [Samples](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/Qiyu-Unity-XR-SDK-Documentation#8-samples)
 * [Downloads](https://github.com/iQIYIVR/QIYU_VR_v3/wiki/SDK-package-Download)
 
 # Unreal Engine
