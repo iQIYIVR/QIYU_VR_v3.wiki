@@ -167,7 +167,7 @@ Fig 4.3 QiyuManager Inspector
 ### 4.3.1 Foveation Level
 Refer to 4.6.1 Foveation Rendering for more details.
 ### 4.3.2 Eye Resolution Scale Factor
-A value of 1.0(recommended) will use the default eye texture resolution specified by the XR device. Values less than 1.0 will use lower resolution eye textures, which may improve performance at the expense of a less sharp image. Values greater than 1.0 will use higher resolution eye textures, resulting in a potentially sharper image at a cost to performance and increased memory usage. Please not exceed 1.0.
+A value of 0.7(recommended) will use the default eye texture resolution specified by the XR device. The lower scale value, the lower resolution eye textures, which can improve performance at the expense of a less sharp image. The higher scale value, the higher resolution eye textures, resulting in a potentially sharper image at a cost to performance and increased memory usage. Please not exceed 1.0.
 ### 4.3.3 Switch to 3Dof Mode
 - HMD 3Dof：Select "MainCamera" under XRRig, and set "Rotation Only" in "Tracking Type".
 - Controller 3Dof：Call the API Utils.SetTrackingPosition(false).
@@ -255,6 +255,10 @@ Fig 4.12 Foveation Rendering Model and Parameters
 Fig 4.13 Foveation Rendering Settings
 
 The higher the Foveation Level, the higher the FPS, but the more the pixel loss, which will affect the clarity of the edge area, please choose the appropriate Level according to the rendering needs. Developers can also set the fixation rendering level and parameters through the APIs provided in 5.1 FR APIs.
+
+Known Issues
+- FFR is invalid when Graphics HDR enabled.
+
 ### 4.6.2 Multi View (Single Pass)
 With Single Pass Stereo rendering (https://docs.unity3d.com/Manual/SinglePassStereoRendering.html), objects are rendered once to the left eye buffer, then duplicated to the right buffer automatically with appropriate modifications for vertex position and view-dependent variables such as reflection. It primarily reduces CPU usage, and the GPU performance is unchanged largely. If your application is CPU-bound or draw call bound, we strongly recommend using Single Pass Stereo rendering to improve performance. 
 You can select "MultiView" in Project Settings->XR Plug-in Management ->Qiyu. MultiView takes effect globally.
@@ -544,6 +548,7 @@ QiyuPlugin.GetAppUpdateInfo(
    }));
 ```
 2. After query DLC info，you can download the DLC resource.
+
 # 7. FAQs
 ## 7.1 XR Rig
 1. If you have multiple scenes with XR Rig in each scene, the Position and Rotation will be automatically reset when you change to a new scene, and the TrackingOriginMode will be recalcated.
@@ -585,11 +590,15 @@ public class QiyuCanvasController : MonoBehaviour
 }
 ```
 ## 7.2 Old Version Porting
-1. When porting to UnityXR SDK v1.0.0, you must delete all the files of the old SDK (delete the QYVRSDK folder, QYVR Sample folder), and then import the new XR plug-in in PackageManager.
+### 7.2.1 From versions prior to 1.0.0
+1. When porting to UnityXR SDK v1.0.0 from v0.X, you must delete all the files of the old SDK (delete the QYVRSDK folder, QYVR Sample folder), and then import the new XR plug-in in PackageManager.
 
 1. The APIs are unified in UnityXR Framework. Unity Editor Console may report error when the v1.0.0 package is imported, you should replace the corresponding APIs according to the documentation.
 
 1. The scripts and components hanging on the original "QVR Camera" prefab and its children should be moved to the "XR Rig" prefab as needed.
+
+### 7.2.2 From version 1.0.0 and above
+Unzip the SDK ZIP, then click "package PackageManager->Add package from disk...", and import the new package.json.
 
 ## 7.3 Multilingual AppName Configuration
 If you need to display different App names in different system languages, you need to import the Android multilingual configuration file when build and configure different app_name fields in each language string.xml. Samples of multilingual packages can be downloaded here:
@@ -630,7 +639,7 @@ Fig 8.1 Import Samples
 
 SDK Samples package provides sample scenes for developers for common VR-specific features such as XR ActionBased, XR DeviceBased, character controller, the acquisition of user account of Qiyu device, Deep linking ,VR input method keyboard, and so on.
 ## 8.3 Sample Scripts
-- QiyuScreenFade.cs script
+- QiyuScreenFade.cs
 
 Sometimes the screen may flash white due to a sudden change in the camera rendering during the on-off screen or scene switching.This script provides the FadeIn effect to solve this issue. Please hang the script on the Main Camera if needed.
 
