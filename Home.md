@@ -1,9 +1,5 @@
 Welcome to QIYU-3 Developer SDK.
 
-# Release Note
-
-### Qiyu Unity XR SDK v1.0.0
-
 <table><td bgcolor=yellow>
 [IMPORTANT NOTICE]: The following SDK should only be paired with Devkits released from June 2021 onwards(QIYU OS v1.6.1 and above). June 2021 DevKits contains hardware upgrades and revisions standard on consumer headsets. For DevKit requests, please send an e-mail to iqvr@iq.com.
 </td></table>
@@ -12,6 +8,29 @@ The new UnityXR SDK is based on the Unity XR Plug-in Framework, which is more un
  
 Moving forward, UnityXR is the focus of Qiyu VR Unity SDK product plan and development. More new features will be provided in UnityXR SDK in future. With this new SDK, you can get better experience and support. So, we strongly recommend you upgrade to the new SDK version.
 
+# Release Note
+
+### Qiyu Unity XR SDK v1.0.2
+
+* **Key Features:**
+1. Provide a Screen Fade function script to optimize the flash white of screen when switch scenes.
+1. Provide UnityXR API XRDevice. RefreshRate to get refresh rate of the display.
+1. The default recommended value of "Eye Resolution Scale Factor"is set to 0.7 to increase FPS.
+
+* **Solved Issues:**
+1. Fixed "Eye Resolution Scale Factor" void issue when App resume.
+1. Fixed a"texture compressed" issue with Linear Color Space rendering.
+1. Fixed the conflict with Unity2021 NewtonSoft JSON library.
+1. Fixed an occasional "gray" rendering issue when screen off and on.
+1. Added the exception protection for platform solution.
+1. Fixed an occasional failure issue of recording screen.
+
+* **Known Issues:**
+1. The Vulkan API is currently an experimental feature that may cause performance decline in  some cases.
+1. The Vulkan API does NOT support MutilView and Foveation Rendering right now.
+1. FFR is invalid when Graphics HDR enabled.
+
+### Qiyu Unity XR SDK v1.0.0
 * **Key Features:**
 1. Support Qiyu 3 device
 1. Support Unity XR plug-in framework
