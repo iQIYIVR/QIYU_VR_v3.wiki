@@ -92,7 +92,7 @@ Fig 3.6 Create XR Rig
 ### Step 7：
 (Required) Drag the QiyuManager prefab into the scene, which located in Packages/Qiyu XR Plugin/Assets directory.Please refer to the 4.3 QiyuManager.
 
-![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/3.7%20Drag%20QiyuManager.prefab%20into%20the%20scene.png)
+![](https://raw.githubusercontent.com/iQIYIVR/QIYU_VR_v3/main/img/3.7%20Drag%20QiyuManager.prefab%20into%20the%20scene.png)
 
 Fig 3.7 Drag "QiyuManager.prefab" into the scene
 ### Step 8：
@@ -161,7 +161,7 @@ Drag the QiyuManager Prefab into the scene if you need.
 
 Fig 4.2 QiyuManager Prefab
 
-![](https://github.com/iQIYIVR/QIYU_VR_v3/blob/main/img/4.3QiyuManager%20Inspector.png)
+![](https://raw.githubusercontent.com/iQIYIVR/QIYU_VR_v3/main/img/4.3QiyuManager%20Inspector.png)
 
 Fig 4.3 QiyuManager Inspector
 ### 4.3.1 Foveation Level
@@ -280,7 +280,7 @@ Fig 4.15 Enable Vulkan
 Known Issues
 - In our performance tests, we found that the Vulkan API is roughly equivalent to OpenGL ES performance. There may be some performance improvements for some games. If your application has a performance drop when using Vulkan compared to OpenGL ES, please submit an error to us and we will evaluate a fix.
 - The Vulkan API is currently an experimental feature that can may cause an application to break or crash. If your application does not experience problems using Vulkan, we encourage you to upgrade your project to Vulkan.
-- The Vulkan API does NOT support MutilView and Foveation Rendering right now.
+- The Vulkan API does NOT support MultiView and Foveation Rendering right now.
 ## 4.7 Menu features
 This guide introduces some functions provided in Menu-Qiyu which can simplify some developer 's work.
 
