@@ -549,6 +549,9 @@ QiyuPlugin.GetAppUpdateInfo(
 ```
 2. After query DLC info，you can download the DLC resource.
 
+## 6.5 PlayerPrefs
+The games and apps on Qiyu Store are required PlayerPrefs to prevent users from losing archived data after the version upgrade.The Unity engine provides PlayerPrefs class for application data persistence. Please refer to https://docs.unity3d.com/ScriptReference/PlayerPrefs.html
+
 # 7. FAQs
 ## 7.1 XR Rig
 1. If you have multiple scenes with XR Rig in each scene, the Position and Rotation will be automatically reset when you change to a new scene, and the TrackingOriginMode will be recalcated.
